@@ -1,0 +1,9 @@
+node_modules/
+backend/Tailstore.API/bin/
+backend/Tailstore.API/obj/
+.git/
+.gitignore
+.DS_Store
+README.md
+*.zip
+*.rar

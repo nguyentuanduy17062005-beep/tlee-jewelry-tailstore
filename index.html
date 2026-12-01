@@ -1,0 +1,3888 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/logo Thương Hiệu 1.png" />
+    <title>TLEE JEWELRY | Trang sức tinh tế vượt thời gian</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700&family=Manrope:wght@200..800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/styles.css">
+    <link rel="stylesheet" href="assets/vendor/swiper/swiper-bundle.min.css">
+    <link rel="stylesheet" href="assets/css/custom.css">
+</head>
+
+<body>
+ <!-- ==========================================
+     TLEE JEWELRY - COMPLETE HEADER
+========================================== -->
+
+<header class="tlee-header">
+
+    <div class="tlee-header-container">
+
+        <!-- LOGO -->
+        <a href="index.html" class="tlee-logo">
+            <img src="assets/images/logo Thương Hiệu 1.png"
+                 alt="TLEE JEWELRY">
+        </a>
+
+        <!-- DESKTOP MENU -->
+        <nav class="tlee-navigation" aria-label="Menu chính">
+            <ul class="tlee-menu">
+
+                <li>
+                    <a href="index.html" class="tlee-menu-link active">
+                        Trang chủ
+                    </a>
+                </li>
+
+                <!-- TRANG SỨC NAM -->
+                <li class="tlee-dropdown">
+                    <a href="shop.html?category=nam" class="tlee-menu-link">
+                        Trang sức nam
+                        <i class="fas fa-chevron-down"></i>
+                    </a>
+
+                    <ul class="tlee-dropdown-menu">
+                        <li><a href="shop.html?category=nhan-nam">Nhẫn nam</a></li>
+                        <li><a href="shop.html?category=day-chuyen-nam">Dây chuyền nam</a></li>
+                        <li><a href="shop.html?category=vong-tay-nam">Vòng tay nam</a></li>
+                    </ul>
+                </li>
+
+                <!-- TRANG SỨC NỮ -->
+                <li class="tlee-dropdown">
+                    <a href="shop.html?category=nu" class="tlee-menu-link">
+                        Trang sức nữ
+                        <i class="fas fa-chevron-down"></i>
+                    </a>
+
+                    <ul class="tlee-dropdown-menu">
+                        <li><a href="shop.html?category=nhan-nu">Nhẫn nữ</a></li>
+                        <li><a href="shop.html?category=day-chuyen-nu">Dây chuyền nữ</a></li>
+                        <li><a href="shop.html?category=bong-tai-nu">Bông tai nữ</a></li>
+                    </ul>
+                </li>
+
+                <!-- BỘ SƯU TẬP -->
+                <li>
+                    <a href="shop.html?collection=all" class="tlee-menu-link">
+                        Bộ sưu tập
+                    </a>
+                </li>
+
+                <!-- GIỚI THIỆU -->
+                <li>
+                    <a href="index.html#tlee-brand-section" class="tlee-menu-link">
+                        Giới thiệu
+                    </a>
+                </li>
+
+                <!-- THANH TOÁN -->
+                <li>
+                    <a href="checkout.html" class="tlee-menu-link">
+                        Thanh toán
+                    </a>
+                </li>
+
+                <!-- ĐĂNG NHẬP -->
+                <li>
+                    <a href="register.html" class="tlee-menu-link tlee-login-link">
+                        Đăng nhập
+                    </a>
+                </li>
+
+            </ul>
+        </nav>
+
+        <!-- ICONS -->
+        <div class="tlee-header-actions">
+
+            <a href="cart.html"
+               class="tlee-icon"
+               aria-label="Giỏ hàng">
+                <img src="assets/images/cart-shopping.svg"
+                     alt="Giỏ hàng">
+            </a>
+
+            <button type="button"
+                    class="tlee-icon"
+                    id="search-icon"
+                    aria-label="Tìm kiếm"
+                    aria-expanded="false">
+                <img src="assets/images/search-icon.svg"
+                     alt="Tìm kiếm">
+            </button>
+
+        </div>
+
+        <!-- MOBILE BUTTON -->
+        <button type="button"
+                class="tlee-menu-toggle"
+                id="hamburger"
+                aria-label="Mở menu"
+                aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+    </div>
+
+    <!-- SEARCH -->
+    <div class="tlee-search-box" id="search-field">
+        <form action="shop.html" method="GET">
+            <input type="text"
+                   name="search"
+                   placeholder="Tìm kiếm trang sức bạn yêu thích..."
+                   aria-label="Tìm kiếm sản phẩm">
+            <button type="submit">Tìm kiếm</button>
+        </form>
+    </div>
+
+    <!-- MOBILE MENU -->
+    <nav class="tlee-mobile-menu"
+         id="mobile-menu"
+         aria-label="Menu điện thoại">
+
+        <ul class="tlee-mobile-list">
+
+            <li>
+                <a href="index.html" class="tlee-mobile-link">
+                    Trang chủ
+                </a>
+            </li>
+
+            <!-- MOBILE MEN -->
+            <li class="tlee-mobile-dropdown">
+
+                <button type="button"
+                        class="tlee-mobile-link tlee-mobile-dropdown-toggle"
+                        aria-expanded="false">
+                    <span>Trang sức nam</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+
+                <ul class="tlee-mobile-submenu">
+                    <li><a href="shop.html?category=nhan-nam">Nhẫn nam</a></li>
+                    <li><a href="shop.html?category=day-chuyen-nam">Dây chuyền nam</a></li>
+                    <li><a href="shop.html?category=vong-tay-nam">Vòng tay nam</a></li>
+                </ul>
+
+            </li>
+
+            <!-- MOBILE WOMEN -->
+            <li class="tlee-mobile-dropdown">
+
+                <button type="button"
+                        class="tlee-mobile-link tlee-mobile-dropdown-toggle"
+                        aria-expanded="false">
+                    <span>Trang sức nữ</span>
+                    <i class="fas fa-chevron-down"></i>
+                </button>
+
+                <ul class="tlee-mobile-submenu">
+                    <li><a href="shop.html?category=nhan-nu">Nhẫn nữ</a></li>
+                    <li><a href="shop.html?category=day-chuyen-nu">Dây chuyền nữ</a></li>
+                    <li><a href="shop.html?category=bong-tai-nu">Bông tai nữ</a></li>
+                </ul>
+
+            </li>
+
+            <li>
+                <a href="shop.html?collection=all" class="tlee-mobile-link">
+                    Bộ sưu tập
+                </a>
+            </li>
+
+            <li>
+                <a href="404.html" class="tlee-mobile-link">
+                    Giới thiệu
+                </a>
+            </li>
+
+            <li>
+                <a href="checkout.html" class="tlee-mobile-link">
+                    Thanh toán
+                </a>
+            </li>
+
+            <li>
+                <a href="register.html" class="tlee-mobile-link">
+                    Đăng nhập
+                </a>
+            </li>
+
+        </ul>
+
+    </nav>
+
+</header>
+
+
+<!-- ==========================================
+     CSS - TLEE JEWELRY HEADER
+========================================== -->
+
+<style>
+
+/* HEADER */
+
+.tlee-header {
+    width: 100%;
+    background: #244B3B;
+    position: relative;
+    z-index: 9999;
+    border-bottom: 1px solid rgba(216,198,162,0.2);
+    box-shadow: 0 3px 15px rgba(0,0,0,0.08);
+}
+
+.tlee-header-container {
+    width: 100%;
+    max-width: 1440px;
+    min-height: 86px;
+    margin: 0 auto;
+    padding: 0 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+}
+
+/* LOGO */
+
+.tlee-logo {
+    flex: 0 0 115px;
+    display: flex;
+    align-items: center;
+    text-decoration: none;
+}
+
+.tlee-logo img {
+    display: block;
+    width: 115px;
+    max-height: 55px;
+    object-fit: contain;
+}
+
+/* DESKTOP MENU */
+
+.tlee-navigation {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 0;
+}
+
+.tlee-menu {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(9px, 1.1vw, 16px);
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.tlee-menu > li {
+    position: relative;
+}
+
+.tlee-menu-link {
+    position: relative;
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    padding: 12px 0;
+
+    color: #F5F1E8;
+    font-family: 'Be Vietnam Pro', sans-serif;
+    font-size: 10px;
+    font-weight: 500;
+    letter-spacing: 0.15px;
+    text-decoration: none;
+    text-transform: uppercase;
+    white-space: nowrap;
+
+    transition: color 0.3s ease;
+}
+
+.tlee-menu-link:hover,
+.tlee-menu-link.active {
+    color: #D8C6A2;
+}
+
+.tlee-menu-link::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    bottom: 5px;
+    width: 0;
+    height: 1px;
+    background: #D8C6A2;
+    transform: translateX(-50%);
+    transition: width 0.3s ease;
+}
+
+.tlee-menu-link:hover::after,
+.tlee-menu-link.active::after {
+    width: 100%;
+}
+
+/* LOGIN */
+
+.tlee-login-link {
+    color: #D8C6A2;
+}
+
+/* DROPDOWN */
+
+.tlee-dropdown {
+    position: relative;
+}
+
+.tlee-dropdown .tlee-menu-link i {
+    font-size: 9px;
+    transition: transform 0.3s ease;
+}
+
+.tlee-dropdown:hover .tlee-menu-link i {
+    transform: rotate(180deg);
+}
+
+.tlee-dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: -15px;
+    min-width: 210px;
+    margin: 0;
+    padding: 10px;
+    list-style: none;
+
+    background: #FFFFFF;
+    border: 1px solid #E8E5DE;
+    border-radius: 5px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+    z-index: 10000;
+}
+
+.tlee-dropdown:hover > .tlee-dropdown-menu,
+.tlee-dropdown:focus-within > .tlee-dropdown-menu {
+    display: block;
+}
+
+.tlee-dropdown-menu li a {
+    display: block;
+    padding: 12px 14px;
+    color: #292D29;
+    font-family: 'Be Vietnam Pro', sans-serif;
+    font-size: 12px;
+    text-decoration: none;
+    border-radius: 4px;
+    transition: all 0.25s ease;
+}
+
+.tlee-dropdown-menu li a:hover {
+    background: #244B3B;
+    color: #F5F1E8;
+}
+
+/* ICONS */
+
+.tlee-header-actions {
+    flex: 0 0 auto;
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.tlee-icon {
+    width: 25px;
+    height: 25px;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    text-decoration: none;
+    transition: transform 0.3s ease;
+}
+
+.tlee-icon:hover {
+    transform: translateY(-2px);
+}
+
+.tlee-icon img {
+    width: 21px;
+    height: 21px;
+    object-fit: contain;
+    filter: brightness(0) invert(1);
+}
+
+/* SEARCH */
+
+.tlee-search-box {
+    display: none;
+    width: 100%;
+    max-width: 1440px;
+    margin: 0 auto;
+    padding: 0 30px 18px;
+}
+
+.tlee-search-box.active {
+    display: block;
+}
+
+.tlee-search-box form {
+    display: flex;
+    max-width: 480px;
+    margin-left: auto;
+    background: #F5F1E8;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.tlee-search-box input {
+    flex: 1;
+    min-width: 0;
+    padding: 13px 16px;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: #292D29;
+    font-family: 'Be Vietnam Pro', sans-serif;
+    font-size: 13px;
+}
+
+.tlee-search-box button {
+    padding: 0 20px;
+    border: none;
+    background: #52745F;
+    color: #FFFFFF;
+    font-family: 'Be Vietnam Pro', sans-serif;
+    font-size: 12px;
+    cursor: pointer;
+}
+
+.tlee-search-box button:hover {
+    background: #244B3B;
+}
+
+/* MOBILE BUTTON */
+
+.tlee-menu-toggle {
+    display: none;
+    width: 30px;
+    padding: 4px;
+    border: none;
+    background: transparent;
+    cursor: pointer;
+}
+
+.tlee-menu-toggle span {
+    display: block;
+    width: 23px;
+    height: 2px;
+    margin: 5px 0;
+    background: #F5F1E8;
+    transition: all 0.3s ease;
+}
+
+/* MOBILE MENU */
+
+.tlee-mobile-menu {
+    display: none;
+    width: 100%;
+    padding: 12px 24px 22px;
+    background: #244B3B;
+    border-top: 1px solid rgba(245,241,232,0.15);
+    font-family: 'Be Vietnam Pro', sans-serif;
+}
+
+.tlee-mobile-menu.active {
+    display: block;
+}
+
+.tlee-mobile-list {
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 0;
+    list-style: none;
+}
+
+.tlee-mobile-list > li {
+    border-bottom: 1px solid rgba(245,241,232,0.14);
+}
+
+.tlee-mobile-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    padding: 15px 5px;
+
+    color: #F5F1E8;
+    background: transparent;
+    border: none;
+    text-align: left;
+    text-decoration: none;
+    font-family: 'Be Vietnam Pro', sans-serif;
+    font-size: 13px;
+    font-weight: 500;
+    cursor: pointer;
+    transition: color 0.3s ease;
+}
+
+.tlee-mobile-link:hover {
+    color: #D8C6A2;
+}
+
+/* MOBILE DROPDOWN */
+
+.tlee-mobile-dropdown-toggle i {
+    color: #D8C6A2;
+    font-size: 10px;
+    transition: transform 0.3s ease;
+}
+
+.tlee-mobile-dropdown.open .tlee-mobile-dropdown-toggle i {
+    transform: rotate(180deg);
+}
+
+.tlee-mobile-submenu {
+    display: none;
+    margin: 0 0 10px;
+    padding: 5px 0 8px 15px;
+    list-style: none;
+    background: rgba(255,255,255,0.04);
+    border-radius: 6px;
+}
+
+.tlee-mobile-dropdown.open .tlee-mobile-submenu {
+    display: block;
+}
+
+.tlee-mobile-submenu li a {
+    display: block;
+    padding: 11px 13px;
+    color: rgba(245,241,232,0.8);
+    font-size: 12px;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+.tlee-mobile-submenu li a:hover {
+    color: #D8C6A2;
+    padding-left: 18px;
+}
+
+/* TABLET */
+
+@media (max-width: 1150px) {
+
+    .tlee-header-container {
+        padding: 0 18px;
+        gap: 10px;
+    }
+
+    .tlee-logo {
+        flex-basis: 95px;
+    }
+
+    .tlee-logo img {
+        width: 95px;
+    }
+
+    .tlee-menu {
+        gap: 8px;
+    }
+
+    .tlee-menu-link {
+        font-size: 9px;
+    }
+
+    .tlee-header-actions {
+        gap: 9px;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 850px) {
+
+    .tlee-header-container {
+        min-height: 72px;
+        padding: 0 20px;
+        gap: 18px;
+    }
+
+    .tlee-navigation {
+        display: none;
+    }
+
+    .tlee-header-actions {
+        margin-left: auto;
+        gap: 17px;
+    }
+
+    .tlee-menu-toggle {
+        display: block;
+    }
+
+    .tlee-search-box {
+        padding: 0 20px 16px;
+    }
+
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 480px) {
+
+    .tlee-header-container {
+        min-height: 66px;
+        padding: 0 15px;
+        gap: 12px;
+    }
+
+    .tlee-logo {
+        flex-basis: 110px;
+    }
+
+    .tlee-logo img {
+        width: 110px;
+    }
+
+    .tlee-header-actions {
+        gap: 13px;
+    }
+
+    .tlee-search-box {
+        padding: 0 15px 14px;
+    }
+
+    .tlee-mobile-menu {
+        padding: 10px 18px 20px;
+    }
+
+}
+
+</style>
+
+
+<!-- ==========================================
+     JAVASCRIPT - HEADER FUNCTIONS
+========================================== -->
+
+<script>
+
+document.addEventListener('DOMContentLoaded', function () {
+
+    /* SEARCH */
+
+    const searchIcon = document.getElementById('search-icon');
+    const searchField = document.getElementById('search-field');
+
+    if (searchIcon && searchField) {
+
+        searchIcon.addEventListener('click', function (event) {
+
+            event.stopPropagation();
+
+            searchField.classList.toggle('active');
+
+            const isOpen = searchField.classList.contains('active');
+
+            searchIcon.setAttribute('aria-expanded', isOpen);
+
+            if (isOpen) {
+                const input = searchField.querySelector('input');
+                if (input) input.focus();
+            }
+
+        });
+
+        document.addEventListener('click', function (event) {
+
+            if (
+                !searchField.contains(event.target) &&
+                !searchIcon.contains(event.target)
+            ) {
+                searchField.classList.remove('active');
+                searchIcon.setAttribute('aria-expanded', 'false');
+            }
+
+        });
+
+    }
+
+
+    /* MOBILE MENU */
+
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobile-menu');
+
+    if (hamburger && mobileMenu) {
+
+        hamburger.addEventListener('click', function () {
+
+            mobileMenu.classList.toggle('active');
+
+            const isOpen = mobileMenu.classList.contains('active');
+
+            hamburger.setAttribute('aria-expanded', isOpen);
+
+            hamburger.setAttribute(
+                'aria-label',
+                isOpen ? 'Đóng menu' : 'Mở menu'
+            );
+
+        });
+
+    }
+
+
+    /* MOBILE DROPDOWN */
+
+    const mobileDropdowns = document.querySelectorAll(
+        '.tlee-mobile-dropdown'
+    );
+
+    mobileDropdowns.forEach(function (dropdown) {
+
+        const toggle = dropdown.querySelector(
+            '.tlee-mobile-dropdown-toggle'
+        );
+
+        if (toggle) {
+
+            toggle.addEventListener('click', function () {
+
+                dropdown.classList.toggle('open');
+
+                const isOpen = dropdown.classList.contains('open');
+
+                toggle.setAttribute('aria-expanded', isOpen);
+
+            });
+
+        }
+
+    });
+
+
+    /* CLOSE MOBILE MENU AFTER CLICKING LINK */
+
+    if (mobileMenu) {
+
+        const mobileLinks = mobileMenu.querySelectorAll('a');
+
+        mobileLinks.forEach(function (link) {
+
+            link.addEventListener('click', function () {
+
+                mobileMenu.classList.remove('active');
+
+                if (hamburger) {
+                    hamburger.setAttribute('aria-expanded', 'false');
+                }
+
+            });
+
+        });
+
+    }
+
+});
+
+</script>
+
+
+
+
+<!-- =========================================
+     TLEE JEWELRY - 3 BANNERS VERTICAL
+========================================= -->
+
+<section id="tlee-vertical-banners">
+
+    <!-- BANNER 1 -->
+    <div class="tlee-vertical-banner">
+
+        <img src="assets/images/banner 4.png"
+             alt="TLEE Jewelry Timeless Beauty">
+
+        <div class="tlee-banner-overlay"></div>
+
+        <div class="tlee-banner-content">
+            <span class="tlee-banner-eyebrow">
+                TLEE JEWELRY COLLECTION
+            </span>
+
+            <h2>Timeless Beauty</h2>
+
+            <p>
+                Khám phá vẻ đẹp tinh tế từ bộ sưu tập trang sức mới nhất.
+            </p>
+
+            <a href="shop.html" class="tlee-banner-button">
+                <span>Khám phá ngay</span>
+                <span class="tlee-banner-arrow">⟶</span>
+            </a>
+        </div>
+
+    </div>
+
+
+    <!-- BANNER 2 -->
+    <div class="tlee-vertical-banner">
+
+        <img src="assets/images/Banner 2.png"
+             alt="TLEE Jewelry Elegant Jewelry">
+
+        <div class="tlee-banner-overlay"></div>
+
+        <div class="tlee-banner-content">
+            <span class="tlee-banner-eyebrow">
+                ELEGANCE IN EVERY DETAIL
+            </span>
+
+            <h2>Elegant Jewelry</h2>
+
+            <p>
+                Tôn vinh phong cách riêng với những thiết kế trang sức thanh lịch.
+            </p>
+
+            <a href="shop.html" class="tlee-banner-button">
+                <span>Xem bộ sưu tập</span>
+                <span class="tlee-banner-arrow">⟶</span>
+            </a>
+        </div>
+
+    </div>
+
+
+    <!-- BANNER 3 -->
+    <div class="tlee-vertical-banner">
+
+        <img src="assets/images/BANNER TIMELESS.png"
+             alt="TLEE Jewelry New Collection">
+
+        <div class="tlee-banner-overlay"></div>
+
+        <div class="tlee-banner-content">
+            <span class="tlee-banner-eyebrow">
+                DISCOVER YOUR STYLE
+            </span>
+
+            <h2>New Collection</h2>
+
+            <p>
+                Những thiết kế tinh xảo tạo nên dấu ấn riêng cho phong cách của bạn.
+            </p>
+
+            <a href="shop.html" class="tlee-banner-button">
+                <span>Khám phá ngay</span>
+                <span class="tlee-banner-arrow">⟶</span>
+            </a>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     CSS - TLEE JEWELRY BANNERS
+========================================= -->
+
+<style>
+
+/* SECTION */
+#tlee-vertical-banners {
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background: #FFFFFF;
+    font-family: "Be Vietnam Pro", sans-serif;
+}
+
+#tlee-vertical-banners,
+#tlee-vertical-banners * {
+    box-sizing: border-box;
+}
+
+
+/* EACH BANNER */
+#tlee-vertical-banners .tlee-vertical-banner {
+    position: relative;
+    display: block;
+    width: 100%;
+    height: 620px;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background: #244B3B;
+    border: 0;
+    border-bottom: 3px solid #FFFFFF;
+}
+
+
+/* IMAGE */
+#tlee-vertical-banners .tlee-vertical-banner > img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    display: block;
+    width: 100% !important;
+    height: 100% !important;
+    max-width: none !important;
+    margin: 0;
+    padding: 0;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 1s ease;
+}
+
+#tlee-vertical-banners .tlee-vertical-banner:hover > img {
+    transform: scale(1.035);
+}
+
+
+/* OVERLAY */
+#tlee-vertical-banners .tlee-banner-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+    background: linear-gradient(
+        90deg,
+        rgba(20, 50, 37, 0.88) 0%,
+        rgba(20, 50, 37, 0.65) 45%,
+        rgba(20, 50, 37, 0.08) 100%
+    );
+}
+
+
+/* CONTENT */
+#tlee-vertical-banners .tlee-banner-content {
+    position: absolute;
+    z-index: 2;
+    top: 50%;
+    left: max(7%, calc((100% - 1200px) / 2));
+    width: min(720px, 80%);
+    transform: translateY(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+
+/* EYEBROW */
+#tlee-vertical-banners .tlee-banner-eyebrow {
+    display: block;
+    margin: 0 0 30px;
+    color: #FFFFFF;
+    font-size: 14px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    line-height: 1.5;
+}
+
+
+/* TITLE */
+#tlee-vertical-banners .tlee-banner-content h2 {
+    margin: 0 0 22px;
+    padding: 0;
+    color: #FFFFFF;
+    font-family: "Playfair Display", Georgia, serif;
+    font-size: clamp(48px, 7vw, 88px);
+    font-weight: 600;
+    line-height: 1.12;
+    letter-spacing: -2px;
+}
+
+
+/* DESCRIPTION */
+#tlee-vertical-banners .tlee-banner-content p {
+    max-width: 650px;
+    margin: 0 0 42px;
+    padding: 0;
+    color: #FFFFFF;
+    font-family: "Be Vietnam Pro", sans-serif;
+    font-size: 18px;
+    font-weight: 400;
+    line-height: 1.8;
+}
+
+
+/* BUTTON */
+#tlee-vertical-banners .tlee-banner-button {
+    min-width: 268px;
+    min-height: 68px;
+    padding: 0 30px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+    border: 1px solid #FFFFFF;
+    border-radius: 50px;
+    background: transparent;
+    color: #FFFFFF;
+    font-family: "Be Vietnam Pro", sans-serif;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+#tlee-vertical-banners .tlee-banner-button:hover {
+    background: #FFFFFF;
+    color: #244B3B;
+}
+
+#tlee-vertical-banners .tlee-banner-arrow {
+    font-size: 24px;
+    line-height: 1;
+    transition: transform 0.3s ease;
+}
+
+#tlee-vertical-banners .tlee-banner-button:hover .tlee-banner-arrow {
+    transform: translateX(6px);
+}
+
+
+/* TABLET */
+@media (max-width: 768px) {
+
+    #tlee-vertical-banners .tlee-vertical-banner {
+        height: 480px;
+    }
+
+    #tlee-vertical-banners .tlee-banner-content {
+        left: 8%;
+        width: 82%;
+    }
+
+    #tlee-vertical-banners .tlee-banner-eyebrow {
+        margin-bottom: 22px;
+        font-size: 11px;
+        letter-spacing: 3px;
+    }
+
+    #tlee-vertical-banners .tlee-banner-content h2 {
+        font-size: 52px;
+    }
+
+    #tlee-vertical-banners .tlee-banner-content p {
+        margin-bottom: 30px;
+        font-size: 15px;
+    }
+
+    #tlee-vertical-banners .tlee-banner-button {
+        min-width: 220px;
+        min-height: 55px;
+        padding: 0 23px;
+        font-size: 14px;
+    }
+}
+
+
+/* MOBILE */
+@media (max-width: 480px) {
+
+    #tlee-vertical-banners .tlee-vertical-banner {
+        height: 400px;
+    }
+
+    #tlee-vertical-banners .tlee-banner-content {
+        left: 7%;
+        width: 86%;
+    }
+
+    #tlee-vertical-banners .tlee-banner-eyebrow {
+        margin-bottom: 17px;
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    #tlee-vertical-banners .tlee-banner-content h2 {
+        font-size: 39px;
+        letter-spacing: -1px;
+    }
+
+    #tlee-vertical-banners .tlee-banner-content p {
+        margin-bottom: 25px;
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    #tlee-vertical-banners .tlee-banner-button {
+        min-width: 195px;
+        min-height: 48px;
+        padding: 0 20px;
+        font-size: 12px;
+    }
+
+    #tlee-vertical-banners .tlee-banner-arrow {
+        font-size: 19px;
+    }
+}
+
+</style>
+
+
+
+
+
+
+<!-- =========================================
+     PRODUCT CATEGORY BANNERS
+========================================= -->
+
+<section id="product-banners" class="tlee-category-section">
+
+    <div class="tlee-category-container">
+
+        <!-- SECTION HEADING -->
+        <div class="tlee-category-heading">
+
+            <span>EXPLORE TLEE JEWELRY</span>
+
+            <h2>Khám phá bộ sưu tập</h2>
+
+            <p>
+                Tìm kiếm thiết kế trang sức phù hợp với phong cách riêng của bạn.
+            </p>
+
+        </div>
+
+
+        <div class="tlee-category-grid">
+
+            <!-- CATEGORY 1: TRANG SỨC NAM -->
+            <div class="tlee-category-item">
+
+                <div class="category-banner">
+
+                    <img src="assets/images/Nhẫn Nam Bản Vuông Mạnh Mẽ.png"
+                         alt="Bộ sưu tập trang sức nam">
+
+                    <div class="tlee-category-overlay"></div>
+
+                    <div class="tlee-category-content">
+
+                        <span>COLLECTION 01</span>
+
+                        <h2>Trang sức nam</h2>
+
+                        <a href="shop.html?category=nam" class="tlee-category-button">
+                            Khám phá ngay
+                            <span>→</span>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CATEGORY 2: TRANG SỨC NỮ -->
+            <div class="tlee-category-item">
+
+                <div class="category-banner">
+
+                    <img src="assets/images/Nhẫn Bạc Bản Mảnh Hình Hoa.png"
+                         alt="Bộ sưu tập trang sức nữ">
+
+                    <div class="tlee-category-overlay"></div>
+
+                    <div class="tlee-category-content">
+
+                        <span>COLLECTION 02</span>
+
+                        <h2>Trang sức nữ</h2>
+
+                        <a href="shop.html?category=nu" class="tlee-category-button">
+                            Khám phá ngay
+                            <span>→</span>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- CATEGORY 3: BỘ SƯU TẬP -->
+            <div class="tlee-category-item">
+
+                <div class="category-banner">
+
+                    <img src="assets/images/Nhẫn Đôi Thiết kế Tinh Tế.png"
+                         alt="Bộ sưu tập trang sức TLEE JEWELRY">
+
+                    <div class="tlee-category-overlay"></div>
+
+                    <div class="tlee-category-content">
+
+                        <span>COLLECTION 03</span>
+
+                        <h2>Bộ sưu tập</h2>
+
+                        <a href="shop.html?collection=all" class="tlee-category-button">
+                            Khám phá ngay
+                            <span>→</span>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </div>
+
+</section>
+
+
+
+<!-- =========================================
+     CSS - TLEE JEWELRY
+     GREEN - WHITE - BEIGE
+========================================= -->
+
+<style>
+
+/* =========================================
+   1. BRAND COLORS & FONT
+========================================= */
+
+#product-slider,
+#product-banners {
+    --tlee-green: #244B3B;
+    --tlee-green-light: #52745F;
+    --tlee-beige: #F5F1E8;
+    --tlee-white: #FFFFFF;
+    --tlee-text: #292D29;
+    --tlee-muted: #777777;
+
+    font-family: "Be Vietnam Pro", sans-serif;
+    color: var(--tlee-text);
+}
+
+#product-slider *,
+#product-banners *,
+#product-slider *::before,
+#product-banners *::before,
+#product-slider *::after,
+#product-banners *::after {
+    box-sizing: border-box;
+}
+
+
+/* =========================================
+   2. MAIN SLIDER
+========================================= */
+
+#product-slider {
+    position: relative;
+    width: 100%;
+    overflow: hidden;
+    background: #244B3B;
+}
+
+#product-slider .main-slider {
+    width: 100%;
+    height: 620px;
+    overflow: hidden;
+}
+
+#product-slider .swiper-wrapper {
+    height: 100%;
+}
+
+#product-slider .tlee-slide {
+    position: relative;
+    width: 100%;
+    height: 620px;
+    overflow: hidden;
+    background: #244B3B;
+}
+
+
+/* SLIDER IMAGE */
+
+#product-slider .tlee-slide > img {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform 1.2s ease;
+}
+
+#product-slider .swiper-slide-active > img {
+    transform: scale(1.035);
+}
+
+
+/* IMAGE OVERLAY */
+
+#product-slider .tlee-slide-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+
+    background: linear-gradient(
+        90deg,
+        rgba(25, 55, 42, 0.78) 0%,
+        rgba(36, 75, 59, 0.48) 50%,
+        rgba(36, 75, 59, 0.10) 100%
+    );
+}
+
+
+/* SLIDER CONTENT */
+
+#product-slider .tlee-slide-content {
+    position: absolute;
+    z-index: 2;
+
+    top: 50%;
+    left: max(8%, calc((100% - 1200px) / 2));
+
+    width: min(650px, 75%);
+
+    transform: translateY(-50%);
+
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+
+/* EYEBROW */
+
+#product-slider .tlee-slide-eyebrow {
+    display: block;
+    margin-bottom: 19px;
+
+    color: #F5F1E8;
+
+    font-family: "Be Vietnam Pro", sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+
+/* SLIDER TITLE */
+
+#product-slider .tlee-slide-content h2 {
+    margin: 0 0 17px;
+
+    color: #FFFFFF;
+
+    font-family: "Playfair Display", serif;
+    font-size: clamp(42px, 5.2vw, 70px);
+    font-weight: 600;
+    line-height: 1.15;
+    letter-spacing: -1px;
+}
+
+
+/* SLIDER DESCRIPTION */
+
+#product-slider .tlee-slide-content p {
+    max-width: 510px;
+    margin: 0 0 30px;
+
+    color: #F5F1E8;
+
+    font-family: "Be Vietnam Pro", sans-serif;
+    font-size: 14px;
+    font-weight: 400;
+    line-height: 1.9;
+}
+
+
+/* SLIDER BUTTON */
+
+#product-slider .tlee-slide-button {
+    min-height: 48px;
+    padding: 0 23px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+
+    border: 1px solid #FFFFFF;
+    border-radius: 30px;
+
+    background: #FFFFFF;
+    color: #244B3B;
+
+    font-family: "Be Vietnam Pro", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+#product-slider .tlee-slide-button span {
+    font-size: 17px;
+    transition: transform 0.3s ease;
+}
+
+#product-slider .tlee-slide-button:hover {
+    background: #244B3B;
+    border-color: #FFFFFF;
+    color: #FFFFFF;
+}
+
+#product-slider .tlee-slide-button:hover span {
+    transform: translateX(4px);
+}
+
+
+/* LIGHT BUTTON */
+
+#product-slider .tlee-button-light {
+    background: transparent;
+    border-color: #FFFFFF;
+    color: #FFFFFF;
+}
+
+#product-slider .tlee-button-light:hover {
+    background: #FFFFFF;
+    border-color: #FFFFFF;
+    color: #244B3B;
+}
+
+
+/* =========================================
+   3. SLIDER NAVIGATION
+========================================= */
+
+#product-slider .tlee-slider-prev,
+#product-slider .tlee-slider-next {
+    width: 43px;
+    height: 43px;
+
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    border-radius: 50%;
+
+    background: rgba(36, 75, 59, 0.25);
+    color: #FFFFFF;
+
+    transition: all 0.3s ease;
+}
+
+#product-slider .tlee-slider-prev:hover,
+#product-slider .tlee-slider-next:hover {
+    background: #FFFFFF;
+    border-color: #FFFFFF;
+    color: #244B3B;
+}
+
+#product-slider .tlee-slider-prev::after,
+#product-slider .tlee-slider-next::after {
+    font-size: 14px;
+    font-weight: 700;
+}
+
+
+/* =========================================
+   4. CATEGORY SECTION
+========================================= */
+
+#product-banners {
+    width: 100%;
+    padding: 75px 25px 85px;
+    background: #F5F1E8;
+}
+
+#product-banners .tlee-category-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+/* SECTION HEADING */
+
+#product-banners .tlee-category-heading {
+    margin-bottom: 38px;
+    text-align: center;
+}
+
+#product-banners .tlee-category-heading > span {
+    display: block;
+    margin-bottom: 10px;
+
+    color: #52745F;
+
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+}
+
+#product-banners .tlee-category-heading h2 {
+    margin: 0 0 12px;
+
+    color: #244B3B;
+
+    font-family: "Playfair Display", serif;
+    font-size: 34px;
+    font-weight: 600;
+}
+
+#product-banners .tlee-category-heading p {
+    margin: 0;
+
+    color: #777777;
+
+    font-family: "Be Vietnam Pro", sans-serif;
+    font-size: 12px;
+    line-height: 1.8;
+}
+
+
+/* CATEGORY GRID */
+
+#product-banners .tlee-category-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 22px;
+}
+
+#product-banners .tlee-category-item {
+    min-width: 0;
+}
+
+
+/* CATEGORY IMAGE */
+
+#product-banners .category-banner {
+    position: relative;
+
+    width: 100%;
+    height: 390px;
+
+    overflow: hidden;
+    border-radius: 5px;
+
+    background: #244B3B;
+}
+
+#product-banners .category-banner > img {
+    position: absolute;
+    inset: 0;
+
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    transition: transform 0.8s ease;
+}
+
+#product-banners .category-banner:hover > img {
+    transform: scale(1.07);
+}
+
+
+/* CATEGORY OVERLAY */
+
+#product-banners .tlee-category-overlay {
+    position: absolute;
+    inset: 0;
+
+    background: linear-gradient(
+        180deg,
+        rgba(36, 75, 59, 0.05) 0%,
+        rgba(36, 75, 59, 0.35) 45%,
+        rgba(25, 55, 42, 0.85) 100%
+    );
+
+    transition: background 0.4s ease;
+}
+
+#product-banners .category-banner:hover .tlee-category-overlay {
+    background: rgba(36, 75, 59, 0.65);
+}
+
+
+/* CATEGORY CONTENT */
+
+#product-banners .tlee-category-content {
+    position: absolute;
+    inset: 0;
+    z-index: 2;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: flex-end;
+
+    padding: 35px 20px;
+    text-align: center;
+}
+
+#product-banners .tlee-category-content > span {
+    margin-bottom: 11px;
+
+    color: #F5F1E8;
+
+    font-size: 9px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+#product-banners .tlee-category-content h2 {
+    margin: 0 0 20px;
+
+    color: #FFFFFF;
+
+    font-family: "Playfair Display", serif;
+    font-size: 27px;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+
+/* CATEGORY BUTTON */
+
+#product-banners .tlee-category-button {
+    min-height: 42px;
+    padding: 0 19px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    border: 1px solid #FFFFFF;
+    border-radius: 25px;
+
+    background: #FFFFFF;
+    color: #244B3B;
+
+    font-family: "Be Vietnam Pro", sans-serif;
+    font-size: 10px;
+    font-weight: 600;
+
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+#product-banners .tlee-category-button span {
+    font-size: 15px;
+    transition: transform 0.3s ease;
+}
+
+#product-banners .tlee-category-button:hover {
+    background: #244B3B;
+    border-color: #FFFFFF;
+    color: #FFFFFF;
+}
+
+#product-banners .tlee-category-button:hover span {
+    transform: translateX(4px);
+}
+
+
+/* =========================================
+   5. TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1024px) {
+
+    #product-slider .main-slider,
+    #product-slider .tlee-slide {
+        height: 520px;
+    }
+
+    #product-slider .tlee-slide-content {
+        left: 7%;
+    }
+
+    #product-banners .tlee-category-grid {
+        gap: 16px;
+    }
+
+    #product-banners .category-banner {
+        height: 320px;
+    }
+
+    #product-banners .tlee-category-content h2 {
+        font-size: 23px;
+    }
+}
+
+
+/* =========================================
+   6. MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 768px) {
+
+    #product-slider .main-slider,
+    #product-slider .tlee-slide {
+        height: 440px;
+    }
+
+    #product-slider .tlee-slide-content {
+        left: 7%;
+        width: 85%;
+    }
+
+    #product-slider .tlee-slide-content h2 {
+        font-size: 43px;
+    }
+
+    #product-slider .tlee-slide-content p {
+        max-width: 420px;
+        font-size: 12px;
+    }
+
+    #product-slider .tlee-slide-eyebrow {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    #product-slider .tlee-slider-prev,
+    #product-slider .tlee-slider-next {
+        width: 34px;
+        height: 34px;
+    }
+
+    #product-slider .tlee-slider-prev {
+        left: 8px;
+    }
+
+    #product-slider .tlee-slider-next {
+        right: 8px;
+    }
+
+    #product-banners {
+        padding: 55px 18px 60px;
+    }
+
+    #product-banners .tlee-category-heading h2 {
+        font-size: 29px;
+    }
+
+    #product-banners .tlee-category-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    #product-banners .category-banner {
+        height: 340px;
+    }
+
+    #product-banners .tlee-category-content h2 {
+        font-size: 27px;
+    }
+}
+
+
+/* =========================================
+   7. SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+    #product-slider .main-slider,
+    #product-slider .tlee-slide {
+        height: 390px;
+    }
+
+    #product-slider .tlee-slide-content {
+        left: 8%;
+        width: 84%;
+    }
+
+    #product-slider .tlee-slide-content h2 {
+        font-size: 35px;
+    }
+
+    #product-slider .tlee-slide-content p {
+        font-size: 11px;
+        line-height: 1.8;
+    }
+
+    #product-slider .tlee-slide-button {
+        min-height: 42px;
+        padding: 0 17px;
+        font-size: 10px;
+    }
+
+    #product-slider .tlee-slide-eyebrow {
+        margin-bottom: 13px;
+        font-size: 8px;
+    }
+
+    #product-banners .tlee-category-heading h2 {
+        font-size: 26px;
+    }
+
+    #product-banners .tlee-category-heading p {
+        font-size: 11px;
+    }
+
+    #product-banners .category-banner {
+        height: 290px;
+    }
+
+}
+
+</style>
+
+
+   
+
+
+
+<!-- =========================================
+     TLEE JEWELRY - FEATURED PRODUCTS (3x2)
+========================================= -->
+
+<section id="featured-products" class="tlee-featured-section">
+    <div class="tlee-featured-container">
+        <div class="tlee-featured-header">
+            <div class="tlee-featured-heading">
+                <span class="tlee-featured-eyebrow">SẢN PHẨM NỔI BẬT</span>
+                <h2>Tuyệt tác trang sức TLEE</h2>
+                <p>6 thiết kế được yêu thích nhất với đường nét chế tác tinh xảo, thanh lịch và bền vững theo thời gian.</p>
+            </div>
+            <a href="shop.html" class="tlee-featured-viewall">
+                <span>Xem tất cả</span>
+                <span aria-hidden="true">→</span>
+            </a>
+        </div>
+
+        <div id="home-products-grid" class="tlee-featured-grid">
+            <!-- PRODUCT 1 -->
+            <article class="tlee-home-card" data-product-id="1">
+                <a href="single-product-page.html?id=1" class="tlee-home-card-media">
+                    <img src="assets/images/Nhẫn vàng đính đá Aurora trang check out.png"
+                         alt="Nhẫn vàng đính đá Aurora"
+                         loading="lazy">
+                    <span class="tlee-home-badge">Nổi bật</span>
+                </a>
+                <div class="tlee-home-card-body">
+                    <span class="tlee-home-category">TRANG SỨC NỮ</span>
+                    <h3 class="tlee-home-title">
+                        <a href="single-product-page.html?id=1">Nhẫn vàng đính đá Aurora</a>
+                    </h3>
+                    <div class="tlee-home-price-row">
+                        <span class="tlee-home-price">1.290.000₫</span>
+                    </div>
+                    <div class="tlee-home-actions">
+                        <button type="button"
+                                class="tlee-home-add-btn"
+                                data-id="1"
+                                data-name="Nhẫn vàng đính đá Aurora"
+                                data-category="TRANG SỨC NỮ"
+                                data-price="1290000"
+                                data-image="assets/images/Nhẫn vàng đính đá Aurora trang check out.png">
+                            <i class="fas fa-shopping-bag" aria-hidden="true"></i>
+                            <span>Thêm vào giỏ</span>
+                        </button>
+                        <a href="single-product-page.html?id=1" class="tlee-home-detail-btn">Chi tiết</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- PRODUCT 2 -->
+            <article class="tlee-home-card" data-product-id="2">
+                <a href="single-product-page.html?id=2" class="tlee-home-card-media">
+                    <img src="assets/images/Dây chuyền vàng Elegance trang 404.png"
+                         alt="Dây chuyền vàng Elegance"
+                         loading="lazy">
+                    <span class="tlee-home-badge tlee-home-badge-gold">Bán chạy</span>
+                </a>
+                <div class="tlee-home-card-body">
+                    <span class="tlee-home-category">BỘ SƯU TẬP MỚI</span>
+                    <h3 class="tlee-home-title">
+                        <a href="single-product-page.html?id=2">Dây chuyền vàng Elegance</a>
+                    </h3>
+                    <div class="tlee-home-price-row">
+                        <span class="tlee-home-price">1.850.000₫</span>
+                    </div>
+                    <div class="tlee-home-actions">
+                        <button type="button"
+                                class="tlee-home-add-btn"
+                                data-id="2"
+                                data-name="Dây chuyền vàng Elegance"
+                                data-category="BỘ SƯU TẬP MỚI"
+                                data-price="1850000"
+                                data-image="assets/images/Dây chuyền vàng Elegance trang 404.png">
+                            <i class="fas fa-shopping-bag" aria-hidden="true"></i>
+                            <span>Thêm vào giỏ</span>
+                        </button>
+                        <a href="single-product-page.html?id=2" class="tlee-home-detail-btn">Chi tiết</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- PRODUCT 3 -->
+            <article class="tlee-home-card" data-product-id="3">
+                <a href="single-product-page.html?id=3" class="tlee-home-card-media">
+                    <img src="assets/images/Nhẫn Nam Bản Vuông Mạnh Mẽ.png"
+                         alt="Nhẫn Nam Bản Vuông Mạnh Mẽ"
+                         loading="lazy">
+                </a>
+                <div class="tlee-home-card-body">
+                    <span class="tlee-home-category">TRANG SỨC NAM</span>
+                    <h3 class="tlee-home-title">
+                        <a href="single-product-page.html?id=3">Nhẫn Nam Bản Vuông Mạnh Mẽ</a>
+                    </h3>
+                    <div class="tlee-home-price-row">
+                        <span class="tlee-home-price">2.300.000₫</span>
+                    </div>
+                    <div class="tlee-home-actions">
+                        <button type="button"
+                                class="tlee-home-add-btn"
+                                data-id="3"
+                                data-name="Nhẫn Nam Bản Vuông Mạnh Mẽ"
+                                data-category="TRANG SỨC NAM"
+                                data-price="2300000"
+                                data-image="assets/images/Nhẫn Nam Bản Vuông Mạnh Mẽ.png">
+                            <i class="fas fa-shopping-bag" aria-hidden="true"></i>
+                            <span>Thêm vào giỏ</span>
+                        </button>
+                        <a href="single-product-page.html?id=3" class="tlee-home-detail-btn">Chi tiết</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- PRODUCT 4 -->
+            <article class="tlee-home-card" data-product-id="4">
+                <a href="single-product-page.html?id=4" class="tlee-home-card-media">
+                    <img src="assets/images/Nhẫn Đôi Thiết kế Tinh Tế.png"
+                         alt="Nhẫn Đôi Bạc Thiết Kế Tinh Tế"
+                         loading="lazy">
+                    <span class="tlee-home-badge">Mới</span>
+                </a>
+                <div class="tlee-home-card-body">
+                    <span class="tlee-home-category">BỘ SƯU TẬP</span>
+                    <h3 class="tlee-home-title">
+                        <a href="single-product-page.html?id=4">Nhẫn Đôi Bạc Thiết Kế Tinh Tế</a>
+                    </h3>
+                    <div class="tlee-home-price-row">
+                        <span class="tlee-home-price">4.350.000₫</span>
+                    </div>
+                    <div class="tlee-home-actions">
+                        <button type="button"
+                                class="tlee-home-add-btn"
+                                data-id="4"
+                                data-name="Nhẫn Đôi Bạc Thiết Kế Tinh Tế"
+                                data-category="BỘ SƯU TẬP"
+                                data-price="4350000"
+                                data-image="assets/images/Nhẫn Đôi Thiết kế Tinh Tế.png">
+                            <i class="fas fa-shopping-bag" aria-hidden="true"></i>
+                            <span>Thêm vào giỏ</span>
+                        </button>
+                        <a href="single-product-page.html?id=4" class="tlee-home-detail-btn">Chi tiết</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- PRODUCT 5 -->
+            <article class="tlee-home-card" data-product-id="5">
+                <a href="single-product-page.html?id=5" class="tlee-home-card-media">
+                    <img src="assets/images/Nhẫn Nữ Đính Đá To Sang trọng.png"
+                         alt="Nhẫn Nữ Đính Đá To Sang Trọng"
+                         loading="lazy">
+                </a>
+                <div class="tlee-home-card-body">
+                    <span class="tlee-home-category">TRANG SỨC NỮ</span>
+                    <h3 class="tlee-home-title">
+                        <a href="single-product-page.html?id=5">Nhẫn Nữ Đính Đá To Sang Trọng</a>
+                    </h3>
+                    <div class="tlee-home-price-row">
+                        <span class="tlee-home-price">2.560.000₫</span>
+                    </div>
+                    <div class="tlee-home-actions">
+                        <button type="button"
+                                class="tlee-home-add-btn"
+                                data-id="5"
+                                data-name="Nhẫn Nữ Đính Đá To Sang Trọng"
+                                data-category="TRANG SỨC NỮ"
+                                data-price="2560000"
+                                data-image="assets/images/Nhẫn Nữ Đính Đá To Sang trọng.png">
+                            <i class="fas fa-shopping-bag" aria-hidden="true"></i>
+                            <span>Thêm vào giỏ</span>
+                        </button>
+                        <a href="single-product-page.html?id=5" class="tlee-home-detail-btn">Chi tiết</a>
+                    </div>
+                </div>
+            </article>
+
+            <!-- PRODUCT 6 -->
+            <article class="tlee-home-card" data-product-id="6">
+                <a href="single-product-page.html?id=6" class="tlee-home-card-media">
+                    <img src="assets/images/Nhẫn Bạc Bản Mảnh Hình Hoa.png"
+                         alt="Nhẫn Bạc Bản Mảnh Hình Hoa"
+                         loading="lazy">
+                    <span class="tlee-home-badge tlee-home-badge-gold">Độc quyền</span>
+                </a>
+                <div class="tlee-home-card-body">
+                    <span class="tlee-home-category">THIẾT KẾ ĐỘC QUYỀN</span>
+                    <h3 class="tlee-home-title">
+                        <a href="single-product-page.html?id=6">Nhẫn Bạc Bản Mảnh Hình Hoa</a>
+                    </h3>
+                    <div class="tlee-home-price-row">
+                        <span class="tlee-home-price">1.590.000₫</span>
+                    </div>
+                    <div class="tlee-home-actions">
+                        <button type="button"
+                                class="tlee-home-add-btn"
+                                data-id="6"
+                                data-name="Nhẫn Bạc Bản Mảnh Hình Hoa"
+                                data-category="THIẾT KẾ ĐỘC QUYỀN"
+                                data-price="1590000"
+                                data-image="assets/images/Nhẫn Bạc Bản Mảnh Hình Hoa.png">
+                            <i class="fas fa-shopping-bag" aria-hidden="true"></i>
+                            <span>Thêm vào giỏ</span>
+                        </button>
+                        <a href="single-product-page.html?id=6" class="tlee-home-detail-btn">Chi tiết</a>
+                    </div>
+                </div>
+            </article>
+        </div>
+    </div>
+</section>
+
+<style>
+/* =========================================
+   FEATURED PRODUCTS GRID (3x2 DESKTOP, 2 TABLET, 1 MOBILE)
+========================================= */
+#featured-products.tlee-featured-section {
+    width: 100%;
+    padding: 76px 24px 84px;
+    background: #FFFFFF;
+    border-top: 1px solid #E8E5DE;
+    border-bottom: 1px solid #E8E5DE;
+    font-family: "Be Vietnam Pro", sans-serif;
+    box-sizing: border-box;
+}
+
+#featured-products *,
+#featured-products *::before,
+#featured-products *::after {
+    box-sizing: border-box;
+}
+
+#featured-products .tlee-featured-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+#featured-products .tlee-featured-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 36px;
+}
+
+#featured-products .tlee-featured-eyebrow {
+    display: block;
+    margin-bottom: 10px;
+    color: #52745F;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+}
+
+#featured-products .tlee-featured-heading h2 {
+    margin: 0 0 10px;
+    color: #244B3B;
+    font-family: "Playfair Display", serif;
+    font-size: 34px;
+    font-weight: 600;
+    line-height: 1.25;
+}
+
+#featured-products .tlee-featured-heading p {
+    margin: 0;
+    max-width: 600px;
+    color: #777777;
+    font-size: 13px;
+    line-height: 1.75;
+}
+
+#featured-products .tlee-featured-viewall {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    flex-shrink: 0;
+    padding: 11px 22px;
+    border: 1px solid #244B3B;
+    border-radius: 999px;
+    color: #244B3B;
+    background: #FFFFFF;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.25s ease;
+}
+
+#featured-products .tlee-featured-viewall:hover {
+    background: #244B3B;
+    color: #FFFFFF;
+}
+
+/* 3 columns x 2 rows on Desktop */
+#featured-products .tlee-featured-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 26px 24px;
+    align-items: stretch;
+}
+
+#featured-products .tlee-home-card {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    min-width: 0;
+    background: #FFFFFF;
+    border: 1px solid #E8E5DE;
+    border-radius: 12px;
+    overflow: hidden;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+#featured-products .tlee-home-card:hover {
+    transform: translateY(-4px);
+    border-color: #C9BFA9;
+    box-shadow: 0 14px 30px rgba(36, 75, 59, 0.09);
+}
+
+#featured-products .tlee-home-card-media {
+    position: relative;
+    display: block;
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+    background: #F5F1E8;
+    flex-shrink: 0;
+}
+
+#featured-products .tlee-home-card-media img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.45s ease;
+}
+
+#featured-products .tlee-home-card:hover .tlee-home-card-media img {
+    transform: scale(1.05);
+}
+
+#featured-products .tlee-home-badge {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    padding: 5px 12px;
+    border-radius: 999px;
+    background: #244B3B;
+    color: #FFFFFF;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 0.4px;
+}
+
+#featured-products .tlee-home-badge-gold {
+    background: #A58E69;
+}
+
+#featured-products .tlee-home-card-body {
+    display: flex;
+    flex-direction: column;
+    flex: 1 1 auto;
+    padding: 18px 18px 20px;
+    min-width: 0;
+}
+
+#featured-products .tlee-home-category {
+    display: block;
+    margin-bottom: 8px;
+    color: #52745F;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+}
+
+#featured-products .tlee-home-title {
+    margin: 0 0 12px;
+    font-family: "Playfair Display", serif;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.4;
+    min-height: 48px;
+}
+
+#featured-products .tlee-home-title a {
+    color: #292D29;
+    text-decoration: none;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+    word-break: break-word;
+    transition: color 0.2s ease;
+}
+
+#featured-products .tlee-home-title a:hover {
+    color: #244B3B;
+}
+
+#featured-products .tlee-home-price-row {
+    margin-top: auto;
+    margin-bottom: 16px;
+    padding-top: 8px;
+    border-top: 1px solid #F1EDE4;
+}
+
+#featured-products .tlee-home-price {
+    display: inline-block;
+    color: #244B3B;
+    font-size: 16px;
+    font-weight: 700;
+    letter-spacing: 0.2px;
+}
+
+#featured-products .tlee-home-actions {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 10px;
+    align-items: center;
+}
+
+#featured-products .tlee-home-add-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    height: 42px;
+    padding: 0 16px;
+    border: 1px solid #244B3B;
+    border-radius: 999px;
+    background: #244B3B;
+    color: #FFFFFF;
+    font-family: "Be Vietnam Pro", sans-serif;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.25s ease;
+    white-space: nowrap;
+}
+
+#featured-products .tlee-home-add-btn:hover {
+    background: #1A382C;
+    border-color: #1A382C;
+}
+
+#featured-products .tlee-home-detail-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    height: 42px;
+    padding: 0 16px;
+    border: 1px solid #D5CEC0;
+    border-radius: 999px;
+    background: #FFFFFF;
+    color: #244B3B;
+    font-size: 12px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: all 0.25s ease;
+    white-space: nowrap;
+}
+
+#featured-products .tlee-home-detail-btn:hover {
+    border-color: #244B3B;
+    background: #F5F1E8;
+}
+
+/* Tablet: 2 columns */
+@media (max-width: 1023px) {
+    #featured-products.tlee-featured-section {
+        padding: 60px 20px 68px;
+    }
+
+    #featured-products .tlee-featured-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    #featured-products .tlee-featured-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 20px;
+    }
+
+    #featured-products .tlee-featured-heading h2 {
+        font-size: 30px;
+    }
+}
+
+/* Mobile: 1 column */
+@media (max-width: 640px) {
+    #featured-products.tlee-featured-section {
+        padding: 48px 16px 56px;
+    }
+
+    #featured-products .tlee-featured-grid {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    #featured-products .tlee-featured-heading h2 {
+        font-size: 26px;
+    }
+
+    #featured-products .tlee-home-title {
+        min-height: auto;
+    }
+}
+</style>
+
+<!-- TLEE JEWELRY - BRAND SECTION -->
+<section id="tlee-brand-section">
+
+    <div class="container mx-auto px-4">
+
+        <!-- HEADING -->
+        <div class="tlee-brand-heading">
+            <span class="tlee-brand-subtitle">OUR PARTNERS</span>
+            <h2>THƯƠNG HIỆU ĐỒNG HÀNH</h2>
+            <div class="tlee-heading-line"></div>
+            <p>
+                TLEE JEWELRY luôn hướng đến những giá trị tinh tế,
+                chất lượng và vẻ đẹp vượt thời gian.
+            </p>
+        </div>
+
+        <!-- SLIDER -->
+        <div class="swiper tlee-brands-slider">
+            <div class="swiper-wrapper">
+
+                <div class="swiper-slide tlee-brand-item">
+                    <img src="assets/images/Thương Hiệu 2.png"
+                         alt="">
+                    <div class="tlee-brand-overlay">
+                        <span>DIAMAURA</span>
+                    </div>
+                </div>
+
+                <div class="swiper-slide tlee-brand-item">
+                    <img src="assets/images/Thương Hiệu 3.png"
+                         alt="Thiết kế tinh tế">
+                    <div class="tlee-brand-overlay">
+                        <span>SHIMMER SILVER</span>
+                    </div>
+                </div>
+
+                <div class="swiper-slide tlee-brand-item">
+                    <img src="assets/images/thương Hiệu 5.png"
+                         alt="Quà tặng ý nghĩa">
+                    <div class="tlee-brand-overlay">
+                        <span>EURORI</span>
+                    </div>
+                </div>
+
+                <div class="swiper-slide tlee-brand-item">
+                    <img src="assets/images/thương Hiệu 4.png"
+                         alt="Đồng hành lâu dài">
+                    <div class="tlee-brand-overlay">
+                        <span>JEMMIA</span>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="swiper-button-prev tlee-brand-prev"></div>
+            <div class="swiper-button-next tlee-brand-next"></div>
+        </div>
+
+    </div>
+</section>
+
+
+<!-- CSS -->
+<style>
+#tlee-brand-section {
+    width: 100%;
+    padding: 55px 0;
+    background: #FFFFFF;
+    font-family: 'Be Vietnam Pro', sans-serif;
+}
+
+#tlee-brand-section .tlee-brand-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+#tlee-brand-section .tlee-brand-subtitle {
+    display: block;
+    margin-bottom: 12px;
+    color: #244B3B;
+    font-size: 11px;
+    letter-spacing: 2px;
+}
+
+#tlee-brand-section .tlee-brand-heading h2 {
+    margin: 0;
+    color: #244B3B;
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+    font-weight: 600;
+}
+
+#tlee-brand-section .tlee-heading-line {
+    width: 45px;
+    height: 1px;
+    margin: 16px auto;
+    background: #52745F;
+}
+
+#tlee-brand-section .tlee-brand-heading p {
+    margin: 0;
+    color: #777777;
+    font-size: 12px;
+}
+
+/* SWIPER */
+#tlee-brand-section .tlee-brands-slider {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    overflow: hidden;
+    position: relative;
+    padding-bottom: 45px;
+}
+
+/* SLIDE */
+#tlee-brand-section .tlee-brand-item {
+    position: relative;
+    height: 250px;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #F5F1E8;
+}
+
+/* IMAGE */
+#tlee-brand-section .tlee-brand-item img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: blur(1.5px) brightness(0.7);
+    transform: scale(1.03);
+    transition: all 0.5s ease;
+}
+
+#tlee-brand-section .tlee-brand-item:hover img {
+    filter: blur(0) brightness(0.85);
+    transform: scale(1);
+}
+
+/* OVERLAY */
+#tlee-brand-section .tlee-brand-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 2;
+    background: rgba(20, 45, 34, 0.12);
+}
+
+#tlee-brand-section .tlee-brand-overlay span {
+    color: #FFFFFF;
+    font-family: 'Playfair Display', serif;
+    font-size: 34px;
+    font-weight: 600;
+    letter-spacing: 4px;
+    text-align: center;
+    text-shadow: 0 2px 12px rgba(0,0,0,0.4);
+}
+
+/* NAVIGATION */
+#tlee-brand-section .tlee-brand-prev,
+#tlee-brand-section .tlee-brand-next {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background: #FFFFFF;
+    color: #244B3B;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+}
+
+#tlee-brand-section .tlee-brand-prev::after,
+#tlee-brand-section .tlee-brand-next::after {
+    font-size: 14px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+    #tlee-brand-section {
+        padding: 40px 0;
+    }
+
+    #tlee-brand-section .tlee-brand-item {
+        height: 180px;
+    }
+
+    #tlee-brand-section .tlee-brand-overlay span {
+        font-size: 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    #tlee-brand-section .tlee-brand-item {
+        height: 150px;
+    }
+
+    #tlee-brand-section .tlee-brand-overlay span {
+        font-size: 20px;
+    }
+}
+</style>
+
+
+<!-- SWIPER INITIALIZATION -->
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+    if (typeof Swiper !== "undefined") {
+        new Swiper("#tlee-brand-section .tlee-brands-slider", {
+            slidesPerView: 1,
+            spaceBetween: 20,
+            loop: true,
+            navigation: {
+                nextEl: "#tlee-brand-section .tlee-brand-next",
+                prevEl: "#tlee-brand-section .tlee-brand-prev"
+            },
+            breakpoints: {
+                640: {
+                    slidesPerView: 2
+                },
+                1024: {
+                    slidesPerView: 2
+                }
+            }
+        });
+    }
+});
+</script>
+
+
+  
+
+<!-- =========================================
+     TLEE JEWELRY - PROMOTIONAL BANNER
+========================================= -->
+
+<section id="banner" class="tlee-promo-banner">
+
+    <div class="tlee-banner-container">
+
+        <!-- BACKGROUND IMAGE -->
+        <div class="tlee-banner-overlay"></div>
+
+        <!-- BANNER CONTENT -->
+        <div class="tlee-banner-content">
+
+            <span class="tlee-banner-eyebrow">
+                TLEE JEWELRY COLLECTION
+            </span>
+
+            <h2>
+                TLEE JEWELRY – VẺ ĐẸP VƯỢT THỜI GIAN
+            </h2>
+
+            <div class="tlee-banner-divider"></div>
+
+            <p>
+                Tôn vinh phong cách riêng qua từng thiết kế trang sức tinh tế.
+            </p>
+
+            <!-- BANNER BUTTONS -->
+            <div class="tlee-banner-actions">
+
+                <a href="shop.html" class="tlee-banner-button">
+                    Khám phá cửa hàng
+                    <span>→</span>
+                </a>
+
+                <a href="shop.html" class="tlee-banner-button tlee-banner-button-light">
+                    Bộ sưu tập mới
+                    <span>→</span>
+                </a>
+
+                <a href="shop.html" class="tlee-banner-button">
+                    Ưu đãi đặc biệt
+                    <span>→</span>
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     CSS - TLEE JEWELRY BANNER
+     GREEN - WHITE - BEIGE
+========================================= -->
+
+<style>
+
+/* MAIN SECTION */
+
+#banner.tlee-promo-banner {
+    --tlee-green: #244B3B;
+    --tlee-green-light: #52745F;
+    --tlee-beige: #F5F1E8;
+    --tlee-white: #FFFFFF;
+
+    width: 100%;
+    margin: 65px 0;
+    padding: 0 25px;
+
+    font-family: "Be Vietnam Pro", sans-serif;
+}
+
+#banner *,
+#banner *::before,
+#banner *::after {
+    box-sizing: border-box;
+}
+
+/* BANNER CONTAINER */
+
+#banner .tlee-banner-container {
+    position: relative;
+
+    width: 100%;
+    max-width: 1350px;
+    min-height: 430px;
+
+    margin: 0 auto;
+    padding: 70px 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+    border-radius: 7px;
+
+    background-image: url("assets/images/TLEE\ JEWELRY\ –\ VẺ\ ĐẸP\ VƯỢT\ THỜI\ GIAN.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* IMAGE OVERLAY */
+
+#banner .tlee-banner-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: 1;
+
+    background: linear-gradient(
+        90deg,
+        rgba(25, 55, 42, 0.82) 0%,
+        rgba(36, 75, 59, 0.65) 50%,
+        rgba(36, 75, 59, 0.42) 100%
+    );
+}
+
+/* CONTENT */
+
+#banner .tlee-banner-content {
+    position: relative;
+    z-index: 2;
+
+    width: 100%;
+    max-width: 900px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+}
+
+/* EYEBROW */
+
+#banner .tlee-banner-eyebrow {
+    display: block;
+    margin-bottom: 18px;
+
+    color: #F5F1E8;
+
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+/* TITLE */
+
+#banner .tlee-banner-content h2 {
+    margin: 0;
+
+    color: #FFFFFF;
+
+    font-family: "Playfair Display", serif;
+    font-size: clamp(27px, 3.5vw, 43px);
+    font-weight: 600;
+    line-height: 1.35;
+    letter-spacing: 0.2px;
+}
+
+/* DECORATIVE LINE */
+
+#banner .tlee-banner-divider {
+    width: 55px;
+    height: 2px;
+
+    margin: 22px auto;
+
+    background: #F5F1E8;
+}
+
+/* DESCRIPTION */
+
+#banner .tlee-banner-content p {
+    max-width: 650px;
+    margin: 0 0 30px;
+
+    color: #F5F1E8;
+
+    font-family: "Be Vietnam Pro", sans-serif;
+    font-size: 13px;
+    font-weight: 400;
+    line-height: 1.9;
+}
+
+/* BUTTON GROUP */
+
+#banner .tlee-banner-actions {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+/* BUTTON */
+
+#banner .tlee-banner-button {
+    min-height: 46px;
+    padding: 0 20px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 13px;
+
+    border: 1px solid #FFFFFF;
+    border-radius: 30px;
+
+    background: #FFFFFF;
+    color: #244B3B;
+
+    font-family: "Be Vietnam Pro", sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+#banner .tlee-banner-button span {
+    font-size: 15px;
+    transition: transform 0.3s ease;
+}
+
+/* BUTTON HOVER */
+
+#banner .tlee-banner-button:hover {
+    background: #244B3B;
+    border-color: #FFFFFF;
+    color: #FFFFFF;
+}
+
+#banner .tlee-banner-button:hover span {
+    transform: translateX(4px);
+}
+
+/* LIGHT BUTTON */
+
+#banner .tlee-banner-button-light {
+    background: transparent;
+    border-color: #FFFFFF;
+    color: #FFFFFF;
+}
+
+#banner .tlee-banner-button-light:hover {
+    background: #FFFFFF;
+    color: #244B3B;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1024px) {
+
+    #banner .tlee-banner-container {
+        min-height: 390px;
+        padding: 60px 25px;
+    }
+
+    #banner .tlee-banner-content h2 {
+        font-size: 34px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 768px) {
+
+    #banner.tlee-promo-banner {
+        margin: 45px 0;
+        padding: 0 16px;
+    }
+
+    #banner .tlee-banner-container {
+        min-height: 370px;
+        padding: 50px 20px;
+        background-position: center;
+    }
+
+    #banner .tlee-banner-content h2 {
+        font-size: 29px;
+    }
+
+    #banner .tlee-banner-content p {
+        font-size: 12px;
+    }
+
+    #banner .tlee-banner-actions {
+        gap: 10px;
+    }
+
+    #banner .tlee-banner-button {
+        min-height: 42px;
+        padding: 0 16px;
+        font-size: 10px;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+    #banner .tlee-banner-container {
+        min-height: 400px;
+        padding: 45px 16px;
+    }
+
+    #banner .tlee-banner-eyebrow {
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    #banner .tlee-banner-content h2 {
+        font-size: 25px;
+    }
+
+    #banner .tlee-banner-content p {
+        font-size: 11px;
+    }
+
+    #banner .tlee-banner-actions {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    #banner .tlee-banner-button {
+        width: 100%;
+        max-width: 230px;
+    }
+
+}
+
+</style>
+
+
+
+    
+
+<!-- =========================================
+     TLEE JEWELRY - SUBSCRIBE SECTION
+========================================= -->
+
+<section id="subscribe" class="tlee-subscribe-section">
+
+    <div class="tlee-subscribe-container">
+
+        <div class="tlee-subscribe-content">
+
+            <!-- DECORATIVE ICON -->
+            <div class="tlee-subscribe-icon">
+                <span>✉</span>
+            </div>
+
+            <!-- HEADING -->
+            <span class="tlee-subscribe-eyebrow">
+                STAY CONNECTED WITH US
+            </span>
+
+            <h2>
+                ĐĂNG KÝ NHẬN TIN TỪ
+                <span>TLEE JEWELRY</span>
+            </h2>
+
+            <div class="tlee-subscribe-divider"></div>
+
+            <!-- DESCRIPTION -->
+            <p>
+                Cập nhật bộ sưu tập mới, xu hướng trang sức
+                và những ưu đãi dành riêng cho bạn.
+            </p>
+
+            <!-- EMAIL FORM -->
+            <form class="tlee-subscribe-form" method="POST" action="#">
+
+                <div class="tlee-subscribe-input-wrap">
+
+                    <input
+                        type="email"
+                        name="email"
+                        placeholder="Nhập địa chỉ email của bạn"
+                        aria-label="Địa chỉ email"
+                        required
+                    >
+
+                    <button type="submit">
+                        Đăng ký
+                        <span>→</span>
+                    </button>
+
+                </div>
+
+            </form>
+
+            <!-- NOTE -->
+            <span class="tlee-subscribe-note">
+                Nhận thông tin mới nhất từ TLEE JEWELRY
+            </span>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- =========================================
+     CSS - TLEE JEWELRY SUBSCRIBE
+     GREEN - WHITE - BEIGE
+========================================= -->
+
+<style>
+
+/* SECTION */
+
+#subscribe.tlee-subscribe-section {
+    --tlee-green: #244B3B;
+    --tlee-green-light: #52745F;
+    --tlee-beige: #F5F1E8;
+    --tlee-white: #FFFFFF;
+    --tlee-text: #292D29;
+    --tlee-muted: #777777;
+
+    width: 100%;
+    padding: 75px 25px;
+
+    background: #FFFFFF;
+    border-top: 1px solid #E8E5DE;
+
+    font-family: "Be Vietnam Pro", sans-serif;
+}
+
+#subscribe *,
+#subscribe *::before,
+#subscribe *::after {
+    box-sizing: border-box;
+}
+
+/* CONTAINER */
+
+#subscribe .tlee-subscribe-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* CONTENT CARD */
+
+#subscribe .tlee-subscribe-content {
+    max-width: 850px;
+    margin: 0 auto;
+    padding: 55px 35px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    text-align: center;
+
+    background: #F5F1E8;
+    border: 1px solid #E8E5DE;
+    border-radius: 6px;
+}
+
+/* ICON */
+
+#subscribe .tlee-subscribe-icon {
+    width: 48px;
+    height: 48px;
+    margin-bottom: 20px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border: 1px solid #52745F;
+    border-radius: 50%;
+
+    color: #244B3B;
+    font-size: 20px;
+}
+
+/* EYEBROW */
+
+#subscribe .tlee-subscribe-eyebrow {
+    display: block;
+    margin-bottom: 12px;
+
+    color: #52745F;
+
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+}
+
+/* HEADING */
+
+#subscribe .tlee-subscribe-content h2 {
+    margin: 0;
+
+    color: #244B3B;
+
+    font-family: "Playfair Display", serif;
+    font-size: 32px;
+    font-weight: 600;
+    line-height: 1.45;
+    letter-spacing: 0.1px;
+}
+
+#subscribe .tlee-subscribe-content h2 span {
+    color: #52745F;
+}
+
+/* DIVIDER */
+
+#subscribe .tlee-subscribe-divider {
+    width: 45px;
+    height: 2px;
+    margin: 17px auto;
+
+    background: #52745F;
+}
+
+/* DESCRIPTION */
+
+#subscribe .tlee-subscribe-content > p {
+    max-width: 550px;
+    margin: 0 0 27px;
+
+    color: #777777;
+
+    font-family: "Be Vietnam Pro", sans-serif;
+    font-size: 12px;
+    font-weight: 400;
+    line-height: 1.9;
+}
+
+/* FORM */
+
+#subscribe .tlee-subscribe-form {
+    width: 100%;
+    max-width: 490px;
+}
+
+/* INPUT WRAPPER */
+
+#subscribe .tlee-subscribe-input-wrap {
+    width: 100%;
+    min-height: 53px;
+    padding: 5px;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    background: #FFFFFF;
+    border: 1px solid #DCDDD5;
+    border-radius: 35px;
+
+    transition: border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+#subscribe .tlee-subscribe-input-wrap:focus-within {
+    border-color: #52745F;
+    box-shadow: 0 0 0 3px rgba(82, 116, 95, 0.08);
+}
+
+/* INPUT */
+
+#subscribe .tlee-subscribe-input-wrap input {
+    flex: 1;
+    min-width: 0;
+    height: 42px;
+    padding: 0 17px;
+
+    border: none;
+    outline: none;
+    background: transparent;
+
+    color: #292D29;
+
+    font-family: "Be Vietnam Pro", sans-serif;
+    font-size: 12px;
+}
+
+#subscribe .tlee-subscribe-input-wrap input::placeholder {
+    color: #A1A39D;
+    font-size: 11px;
+}
+
+/* BUTTON */
+
+#subscribe .tlee-subscribe-input-wrap button {
+    min-height: 43px;
+    padding: 0 20px;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+
+    border: 1px solid #244B3B;
+    border-radius: 30px;
+
+    background: #244B3B;
+    color: #FFFFFF;
+
+    font-family: "Be Vietnam Pro", sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+
+    white-space: nowrap;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+#subscribe .tlee-subscribe-input-wrap button span {
+    font-size: 15px;
+    transition: transform 0.3s ease;
+}
+
+#subscribe .tlee-subscribe-input-wrap button:hover {
+    background: #52745F;
+    border-color: #52745F;
+}
+
+#subscribe .tlee-subscribe-input-wrap button:hover span {
+    transform: translateX(4px);
+}
+
+/* NOTE */
+
+#subscribe .tlee-subscribe-note {
+    display: block;
+    margin-top: 16px;
+
+    color: #92968F;
+
+    font-size: 10px;
+    font-weight: 400;
+}
+
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 768px) {
+
+    #subscribe.tlee-subscribe-section {
+        padding: 55px 18px;
+    }
+
+    #subscribe .tlee-subscribe-content {
+        padding: 45px 25px;
+    }
+
+    #subscribe .tlee-subscribe-content h2 {
+        font-size: 28px;
+    }
+
+}
+
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+    #subscribe.tlee-subscribe-section {
+        padding: 40px 12px;
+    }
+
+    #subscribe .tlee-subscribe-content {
+        padding: 35px 16px;
+    }
+
+    #subscribe .tlee-subscribe-icon {
+        width: 42px;
+        height: 42px;
+        font-size: 17px;
+    }
+
+    #subscribe .tlee-subscribe-content h2 {
+        font-size: 23px;
+    }
+
+    #subscribe .tlee-subscribe-eyebrow {
+        font-size: 9px;
+        letter-spacing: 1.8px;
+    }
+
+    #subscribe .tlee-subscribe-content > p {
+        font-size: 11px;
+    }
+
+    #subscribe .tlee-subscribe-input-wrap {
+        min-height: 48px;
+        gap: 4px;
+    }
+
+    #subscribe .tlee-subscribe-input-wrap input {
+        padding: 0 10px;
+        font-size: 10px;
+    }
+
+    #subscribe .tlee-subscribe-input-wrap button {
+        min-height: 39px;
+        padding: 0 13px;
+        font-size: 10px;
+    }
+
+}
+
+</style>
+
+
+
+   
+
+</style>
+
+
+<!-- =========================
+     FONT AWESOME
+========================= -->
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+
+<!-- =========================
+     FOOTER TLEE JEWELRY
+========================= -->
+
+<footer class="tlee-footer">
+
+    <div class="tlee-footer-container">
+
+        <!-- CỘT 1: SẢN PHẨM -->
+        <div class="tlee-footer-column">
+            <h3>Sản phẩm</h3>
+            <span class="tlee-footer-line"></span>
+
+            <ul>
+                <li><a href="/shop.html">Tất cả sản phẩm</a></li>
+                <li><a href="/shop.html">Trang sức nữ</a></li>
+                <li><a href="/shop.html">Trang sức nam</a></li>
+                <li><a href="/single-product-page.html">Nhẫn trang sức</a></li>
+                <li><a href="/single-product-page.html">Dây chuyền và phụ kiện</a></li>
+            </ul>
+        </div>
+
+        <!-- CỘT 2: THÔNG TIN -->
+        <div class="tlee-footer-column">
+            <h3>Thông tin</h3>
+            <span class="tlee-footer-line"></span>
+
+            <ul>
+                <li><a href="/shop.html">Cửa hàng</a></li>
+                <li><a href="/single-product-page.html">Chi tiết sản phẩm</a></li>
+                <li><a href="/checkout.html">Thanh toán</a></li>
+                <li><a href="/404.html">Giới thiệu</a></li>
+            </ul>
+        </div>
+
+        <!-- CỘT 3: TÀI KHOẢN -->
+        <div class="tlee-footer-column">
+            <h3>Tài khoản</h3>
+            <span class="tlee-footer-line"></span>
+
+            <ul>
+                <li><a href="/cart.html">Giỏ hàng</a></li>
+                <li><a href="/register.html">Đăng ký</a></li>
+                <li><a href="/register.html">Đăng nhập</a></li>
+            </ul>
+        </div>
+
+        <!-- CỘT 4: MẠNG XÃ HỘI -->
+        <div class="tlee-footer-column">
+            <h3>Kết nối</h3>
+            <span class="tlee-footer-line"></span>
+
+            <ul class="tlee-footer-social">
+
+                <li>
+                    <a href="#" target="_blank" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                        <span>Facebook</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#" target="_blank" aria-label="Twitter">
+                        <i class="fa-brands fa-twitter"></i>
+                        <span>Twitter</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#" target="_blank" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                        <span>Instagram</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#" target="_blank" aria-label="Pinterest">
+                        <i class="fa-brands fa-pinterest-p"></i>
+                        <span>Pinterest</span>
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#" target="_blank" aria-label="YouTube">
+                        <i class="fa-brands fa-youtube"></i>
+                        <span>YouTube</span>
+                    </a>
+                </li>
+
+            </ul>
+        </div>
+
+        <!-- CỘT 5: LIÊN HỆ -->
+        <div class="tlee-footer-column tlee-footer-contact">
+
+            <h3>Liên hệ</h3>
+            <span class="tlee-footer-line"></span>
+
+            <img src="assets/images/logo Thương Hiệu 1.png"
+                 alt="TLEE JEWELRY"
+                 class="tlee-footer-logo">
+
+            <p>
+                Địa chỉ: 206 Nguyễn Khuyến, Trảng Dài, Đồng Nai
+            </p>
+
+            <p class="tlee-footer-phone">
+                Điện thoại: (123) 456-7890
+            </p>
+
+            <a href="mailto:maiyeudntu@hihi.com"
+               class="tlee-footer-email">
+                Email: maiyeudntu@hihi.com
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <!-- FOOTER BOTTOM -->
+    <div class="tlee-footer-bottom">
+
+        <div class="tlee-footer-bottom-container">
+
+            <div class="tlee-footer-copyright">
+
+                <p>
+                    &copy; 2026 TLEE JEWELRY.
+                    Bản quyền thuộc về TLEE JEWELRY.
+                </p>
+
+                <div class="tlee-footer-policies">
+                    <a href="#">Chính sách bảo mật</a>
+                    <a href="#">Điều khoản dịch vụ</a>
+                    <a href="#">Câu hỏi thường gặp</a>
+                </div>
+
+                <p class="tlee-footer-description">
+                    TLEE JEWELRY mang đến những thiết kế trang sức tinh tế,
+                    đa dạng phong cách, giúp khách hàng thể hiện cá tính
+                    và lưu giữ những khoảnh khắc đáng nhớ.
+                </p>
+
+            </div>
+
+            <!-- PAYMENT METHODS: FONT AWESOME -->
+            <div class="tlee-footer-payments">
+
+                <i class="fa-brands fa-paypal"
+                   title="PayPal"
+                   aria-label="PayPal"></i>
+
+                <i class="fa-brands fa-cc-stripe"
+                   title="Stripe"
+                   aria-label="Stripe"></i>
+
+                <i class="fa-brands fa-cc-visa"
+                   title="Visa"
+                   aria-label="Visa"></i>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</footer>
+
+
+<!-- =========================
+     CSS FOOTER TLEE JEWELRY
+========================= -->
+
+<style>
+
+/* FOOTER MAIN */
+
+.tlee-footer {
+    width: 100%;
+    background: #244B3B;
+    color: #F5F1E8;
+    font-family: "Be Vietnam Pro", sans-serif;
+}
+
+.tlee-footer * {
+    box-sizing: border-box;
+}
+
+/* FOOTER CONTAINER */
+
+.tlee-footer-container {
+    width: 100%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 40px 30px 38px;
+
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr 1.3fr;
+    column-gap: 30px;
+}
+
+/* FOOTER COLUMN */
+
+.tlee-footer-column {
+    min-width: 0;
+}
+
+.tlee-footer-column h3 {
+    margin: 0;
+    color: #F5F1E8;
+    font-family: "Playfair Display", serif;
+    font-size: 18px;
+    font-weight: 700;
+    line-height: 1.3;
+}
+
+/* HEADING UNDERLINE */
+
+.tlee-footer-line {
+    display: block;
+    width: 30px;
+    height: 2px;
+    margin: 13px 0 22px;
+    background: #D8C6A2;
+}
+
+/* FOOTER LINKS */
+
+.tlee-footer-column ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+.tlee-footer-column ul li {
+    margin-bottom: 16px;
+}
+
+.tlee-footer-column ul li a {
+    color: #E8E5DE;
+    font-size: 12px;
+    line-height: 1.6;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.tlee-footer-column ul li a:hover,
+.tlee-footer-email:hover {
+    color: #D8C6A2;
+}
+
+/* SOCIAL MEDIA */
+
+.tlee-footer-social {
+    display: flex;
+    flex-direction: column;
+    gap: 17px;
+    padding: 0;
+    margin: 0;
+    list-style: none;
+}
+
+.tlee-footer-social li {
+    margin: 0;
+    padding: 0;
+}
+
+.tlee-footer-social li a {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    color: #E8E5DE;
+    font-size: 13px;
+    line-height: 1.5;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.tlee-footer-social li a i {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 20px;
+    min-width: 20px;
+    height: 22px;
+    color: #FFFFFF;
+    font-size: 19px;
+    text-align: center;
+    transition: all 0.3s ease;
+}
+
+.tlee-footer-social li a:hover {
+    color: #D8C6A2;
+    transform: translateX(4px);
+}
+
+.tlee-footer-social li a:hover i {
+    color: #D8C6A2;
+}
+
+/* CONTACT */
+
+.tlee-footer-logo {
+    display: block;
+    width: 145px;
+    max-height: 48px;
+    object-fit: contain;
+    object-position: left center;
+    margin-bottom: 18px;
+}
+
+.tlee-footer-contact p {
+    margin: 0 0 15px;
+    color: #E8E5DE;
+    font-size: 12px;
+    line-height: 1.6;
+}
+
+.tlee-footer-contact .tlee-footer-phone {
+    color: #F5F1E8;
+    font-size: 13px;
+    font-weight: 700;
+    margin: 18px 0;
+}
+
+.tlee-footer-email {
+    display: inline-block;
+    color: #E8E5DE;
+    font-size: 12px;
+    line-height: 1.6;
+    text-decoration: underline;
+    text-underline-offset: 4px;
+    transition: color 0.3s ease;
+}
+
+/* FOOTER BOTTOM */
+
+.tlee-footer-bottom {
+    border-top: 1px solid rgba(245, 241, 232, 0.2);
+}
+
+.tlee-footer-bottom-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 18px 30px;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.tlee-footer-copyright {
+    flex: 1;
+}
+
+.tlee-footer-copyright p {
+    color: #F5F1E8;
+    font-size: 11px;
+    line-height: 1.7;
+    margin: 0 0 8px;
+}
+
+/* POLICIES */
+
+.tlee-footer-policies {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 10px;
+}
+
+.tlee-footer-policies a {
+    color: #E8E5DE;
+    font-size: 11px;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.tlee-footer-policies a:hover {
+    color: #D8C6A2;
+}
+
+/* DESCRIPTION */
+
+.tlee-footer-copyright .tlee-footer-description {
+    color: #C9D3CB;
+    font-size: 10px;
+    max-width: 650px;
+    margin: 0;
+}
+
+/* PAYMENT ICONS */
+
+.tlee-footer-payments {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 18px;
+}
+
+.tlee-footer-payments i {
+    display: inline-block;
+    color: #FFFFFF;
+    font-size: 32px;
+    line-height: 1;
+    transition: all 0.3s ease;
+}
+
+.tlee-footer-payments i:hover {
+    color: #D8C6A2;
+    transform: translateY(-3px);
+}
+
+/* TABLET */
+
+@media (max-width: 1024px) {
+
+    .tlee-footer-container {
+        grid-template-columns: repeat(3, 1fr);
+        gap: 30px 22px;
+        padding: 35px 25px;
+    }
+
+    .tlee-footer-bottom-container {
+        padding: 18px 25px;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 640px) {
+
+    .tlee-footer-container {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 28px 18px;
+        padding: 30px 20px;
+    }
+
+    .tlee-footer-column h3 {
+        font-size: 16px;
+    }
+
+    .tlee-footer-line {
+        margin: 10px 0 17px;
+    }
+
+    .tlee-footer-column ul li {
+        margin-bottom: 12px;
+    }
+
+    .tlee-footer-column ul li a,
+    .tlee-footer-contact p,
+    .tlee-footer-email {
+        font-size: 11px;
+    }
+
+    .tlee-footer-social {
+        gap: 14px;
+    }
+
+    .tlee-footer-social li a {
+        font-size: 11px;
+        gap: 10px;
+    }
+
+    .tlee-footer-social li a i {
+        font-size: 18px;
+        width: 18px;
+        min-width: 18px;
+    }
+
+    .tlee-footer-contact {
+        grid-column: span 2;
+    }
+
+    .tlee-footer-logo {
+        width: 130px;
+    }
+
+    .tlee-footer-bottom-container {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 18px 20px;
+    }
+
+    .tlee-footer-policies {
+        gap: 10px 14px;
+    }
+
+    .tlee-footer-payments {
+        justify-content: flex-start;
+        gap: 16px;
+    }
+
+    .tlee-footer-payments i {
+        font-size: 28px;
+    }
+
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 380px) {
+
+    .tlee-footer-container {
+        grid-template-columns: 1fr;
+    }
+
+    .tlee-footer-contact {
+        grid-column: span 1;
+    }
+
+}
+
+</style>
+
+<!-- JAVASCRIPT LIBRARIES -->
+<script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/alpinejs@3.x.x/dist/cdn.min.js" defer></script>
+<script src="assets/js/script.js"></script>
+
+</body>
+</html>
+

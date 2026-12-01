@@ -1,0 +1,61 @@
+@Tailstore.API_HostAddress = http://localhost:5221
+
+### 1. Health Check
+GET {{Tailstore.API_HostAddress}}/health
+Accept: application/json
+
+### 2. Đăng ký tài khoản (User đầu tiên tự động thành Admin)
+POST {{Tailstore.API_HostAddress}}/api/auth/register
+Content-Type: application/json
+
+{
+  "email": "admin@tleejewelry.vn",
+  "password": "Password123!",
+  "confirmPassword": "Password123!",
+  "firstName": "Admin",
+  "lastName": "TLEE",
+  "phone": "0901234567"
+}
+
+### 3. Đăng nhập nhận JWT Token
+POST {{Tailstore.API_HostAddress}}/api/auth/login
+Content-Type: application/json
+
+{
+  "email": "admin@tleejewelry.vn",
+  "password": "Password123!"
+}
+
+### 4. Lấy thông tin người dùng hiện tại (cần Bearer Token)
+GET {{Tailstore.API_HostAddress}}/api/auth/me
+Authorization: Bearer {{jwt_token}}
+
+### 5. Làm mới JWT Token (cần Bearer Token)
+POST {{Tailstore.API_HostAddress}}/api/auth/refresh
+Authorization: Bearer {{jwt_token}}
+
+### 6. Phân quyền người dùng (Chỉ Admin)
+POST {{Tailstore.API_HostAddress}}/api/auth/assign-role
+Authorization: Bearer {{jwt_token}}
+Content-Type: application/json
+
+{
+  "userId": 2,
+  "role": "Admin"
+}
+
+### 7. Danh sách người dùng (Chỉ Admin)
+GET {{Tailstore.API_HostAddress}}/api/auth/users
+Authorization: Bearer {{jwt_token}}
+
+### 8. Danh sách danh mục (Public)
+GET {{Tailstore.API_HostAddress}}/api/categories
+Accept: application/json
+
+### 9. Danh sách sản phẩm có lọc & phân trang (Public)
+GET {{Tailstore.API_HostAddress}}/api/products?page=1&pageSize=12&sort=newest
+Accept: application/json
+
+### 10. Lịch sử đơn hàng của tôi (cần Bearer Token)
+GET {{Tailstore.API_HostAddress}}/api/orders/my-orders
+Authorization: Bearer {{jwt_token}}

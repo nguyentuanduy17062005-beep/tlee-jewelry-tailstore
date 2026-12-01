@@ -1,0 +1,9 @@
+node_modules/
+backend/Tailstore.API/bin/
+backend/Tailstore.API/obj/
+.DS_Store
+*.user
+*.suo
+.env
+tailwind.config-old.js
+.gitattributes
