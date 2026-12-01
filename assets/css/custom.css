@@ -316,3 +316,556 @@ button:active,
 }
 
 
+
+/* ==========================================================================
+   TLEE JEWELRY - LUXURY ABOUT SECTION, TEAM SHOWCASE & SITE-WIDE EFFECTS
+   ========================================================================== */
+
+html {
+    scroll-behavior: smooth;
+}
+
+/* Scroll Reveal Animation */
+.tlee-reveal {
+    opacity: 0;
+    transform: translateY(28px);
+    -webkit-transform: translateY(28px);
+    transition: opacity 0.75s cubic-bezier(0.22, 1, 0.36, 1),
+                transform 0.75s cubic-bezier(0.22, 1, 0.36, 1);
+    transition-delay: calc(var(--stagger, 0) * 90ms);
+}
+
+.tlee-reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+    -webkit-transform: translateY(0);
+}
+
+/* Luxury Shine Sweep for CTA Buttons */
+.tlee-banner-button,
+.tlee-category-button,
+.tlee-shine-btn {
+    position: relative;
+    overflow: hidden;
+}
+
+.tlee-banner-button::after,
+.tlee-category-button::after,
+.tlee-shine-btn::after {
+    content: "";
+    position: absolute;
+    top: -50%;
+    left: -75%;
+    width: 50%;
+    height: 200%;
+    background: linear-gradient(
+        120deg,
+        transparent 0%,
+        rgba(255, 255, 255, 0.38) 50%,
+        transparent 100%
+    );
+    transform: skewX(-25deg);
+    transition: left 0.65s ease;
+    pointer-events: none;
+}
+
+.tlee-banner-button:hover::after,
+.tlee-category-button:hover::after,
+.tlee-shine-btn:hover::after {
+    left: 135%;
+}
+
+/* Enhanced Card Elevation & Image Zoom across site */
+.tlee-product-card,
+.tlee-category-card,
+.tlee-review-card,
+.tlee-brand-item {
+    transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+                box-shadow 0.4s ease,
+                border-color 0.4s ease !important;
+}
+
+.tlee-product-card:hover,
+.tlee-category-card:hover,
+.tlee-review-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 18px 38px rgba(20, 45, 34, 0.14);
+}
+
+.tlee-product-card img,
+.tlee-category-card img {
+    transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.tlee-product-card:hover img,
+.tlee-category-card:hover img {
+    transform: scale(1.06);
+}
+
+/* Header subtle glass effect when scrolled */
+header.tlee-header-scrolled {
+    box-shadow: 0 10px 30px rgba(15, 35, 26, 0.12);
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+}
+
+/* ── ABOUT & TEAM SECTION ── */
+.tlee-about-section {
+    position: relative;
+    padding: 80px 0 75px;
+    background: linear-gradient(160deg, #132c21 0%, #1f4435 50%, #152f23 100%);
+    color: #ffffff;
+    overflow: hidden;
+    font-family: 'Be Vietnam Pro', sans-serif;
+}
+
+.tlee-about-bg-glow {
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(circle at 15% 20%, rgba(216, 198, 162, 0.16), transparent 45%),
+        radial-gradient(circle at 85% 75%, rgba(216, 198, 162, 0.12), transparent 45%);
+    pointer-events: none;
+}
+
+.tlee-about-hero {
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 48px;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto 70px;
+    padding: 44px;
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.04);
+    border: 1px solid rgba(216, 198, 162, 0.25);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.25);
+    backdrop-filter: blur(8px);
+}
+
+.tlee-about-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 16px;
+    border-radius: 999px;
+    background: rgba(216, 198, 162, 0.14);
+    border: 1px solid rgba(216, 198, 162, 0.45);
+    color: #e8d8b6;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 2.5px;
+    margin-bottom: 18px;
+}
+
+.tlee-about-title {
+    margin: 0;
+    font-family: 'Playfair Display', serif;
+    font-size: 38px;
+    font-weight: 600;
+    line-height: 1.25;
+    color: #ffffff;
+}
+
+.tlee-about-title span {
+    color: #D8C6A2;
+    font-style: italic;
+}
+
+.tlee-about-divider {
+    width: 68px;
+    height: 2px;
+    margin: 20px 0;
+    background: linear-gradient(90deg, #D8C6A2, transparent);
+}
+
+.tlee-about-desc {
+    margin: 0 0 26px;
+    color: rgba(255, 255, 255, 0.84);
+    font-size: 15px;
+    line-height: 1.75;
+}
+
+.tlee-about-stats {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 14px;
+    margin-bottom: 28px;
+}
+
+.tlee-stat-card {
+    padding: 14px 16px;
+    border-radius: 14px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(216, 198, 162, 0.2);
+    transition: transform 0.35s ease, border-color 0.35s ease, background 0.35s ease;
+}
+
+.tlee-stat-card:hover {
+    transform: translateY(-4px);
+    border-color: rgba(216, 198, 162, 0.6);
+    background: rgba(216, 198, 162, 0.1);
+}
+
+.tlee-stat-num {
+    display: block;
+    font-family: 'Playfair Display', serif;
+    font-size: 24px;
+    font-weight: 700;
+    color: #D8C6A2;
+    margin-bottom: 4px;
+}
+
+.tlee-stat-label {
+    display: block;
+    font-size: 12px;
+    color: rgba(255, 255, 255, 0.78);
+}
+
+.tlee-about-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
+    align-items: center;
+}
+
+.tlee-about-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 13px 26px;
+    border-radius: 999px;
+    background: linear-gradient(135deg, #D8C6A2 0%, #c1a877 100%);
+    color: #163024;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    box-shadow: 0 10px 24px rgba(216, 198, 162, 0.25);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tlee-about-btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 30px rgba(216, 198, 162, 0.4);
+}
+
+.tlee-about-btn-outline {
+    display: inline-flex;
+    align-items: center;
+    padding: 12px 24px;
+    border-radius: 999px;
+    border: 1px solid rgba(216, 198, 162, 0.5);
+    color: #e8d8b6;
+    font-size: 14px;
+    font-weight: 500;
+    text-decoration: none;
+    transition: background 0.3s ease, color 0.3s ease;
+}
+
+.tlee-about-btn-outline:hover {
+    background: rgba(216, 198, 162, 0.15);
+    color: #ffffff;
+}
+
+.tlee-about-visual {
+    position: relative;
+}
+
+.tlee-about-frame {
+    position: relative;
+    border-radius: 20px;
+    overflow: hidden;
+    border: 1px solid rgba(216, 198, 162, 0.38);
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+}
+
+.tlee-about-frame img {
+    display: block;
+    width: 100%;
+    height: 360px;
+    object-fit: cover;
+    transition: transform 0.7s ease;
+}
+
+.tlee-about-frame:hover img {
+    transform: scale(1.05);
+}
+
+.tlee-about-float-tag {
+    position: absolute;
+    left: 18px;
+    right: 18px;
+    bottom: 18px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+    border-radius: 14px;
+    background: rgba(19, 44, 33, 0.86);
+    border: 1px solid rgba(216, 198, 162, 0.4);
+    backdrop-filter: blur(10px);
+    animation: tleeFloatTag 4s ease-in-out infinite;
+}
+
+.tlee-about-float-tag i {
+    color: #D8C6A2;
+    font-size: 18px;
+}
+
+.tlee-about-float-tag strong {
+    display: block;
+    font-size: 13px;
+    letter-spacing: 1.5px;
+    color: #ffffff;
+}
+
+.tlee-about-float-tag span {
+    display: block;
+    font-size: 11px;
+    color: #D8C6A2;
+}
+
+@keyframes tleeFloatTag {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+}
+
+/* ── TEAM SHOWCASE ── */
+.tlee-team-showcase {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.tlee-team-header {
+    text-align: center;
+    margin-bottom: 42px;
+}
+
+.tlee-team-subtitle {
+    display: inline-block;
+    margin-bottom: 10px;
+    color: #D8C6A2;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.tlee-team-header h3 {
+    margin: 0;
+    font-family: 'Playfair Display', serif;
+    font-size: 32px;
+    font-weight: 600;
+    color: #ffffff;
+}
+
+.tlee-team-line {
+    width: 60px;
+    height: 2px;
+    margin: 16px auto;
+    background: linear-gradient(90deg, transparent, #D8C6A2, transparent);
+}
+
+.tlee-team-header p {
+    margin: 0 auto;
+    max-width: 560px;
+    color: rgba(255, 255, 255, 0.78);
+    font-size: 14px;
+    line-height: 1.65;
+}
+
+.tlee-team-grid {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 20px;
+}
+
+.tlee-member-card {
+    position: relative;
+    padding: 28px 16px 24px;
+    border-radius: 20px;
+    background: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(216, 198, 162, 0.22);
+    text-align: center;
+    overflow: hidden;
+    transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+                border-color 0.45s ease,
+                box-shadow 0.45s ease,
+                background 0.45s ease;
+}
+
+.tlee-member-card:hover {
+    transform: translateY(-10px);
+    border-color: #D8C6A2;
+    background: rgba(255, 255, 255, 0.09);
+    box-shadow: 0 22px 45px rgba(0, 0, 0, 0.32), 0 0 22px rgba(216, 198, 162, 0.18);
+}
+
+.tlee-member-shine {
+    position: absolute;
+    top: -60%;
+    left: -90%;
+    width: 60%;
+    height: 220%;
+    background: linear-gradient(120deg, transparent, rgba(216, 198, 162, 0.18), transparent);
+    transform: skewX(-25deg);
+    transition: left 0.75s ease;
+    pointer-events: none;
+}
+
+.tlee-member-card:hover .tlee-member-shine {
+    left: 145%;
+}
+
+.tlee-member-index {
+    position: absolute;
+    top: 14px;
+    right: 16px;
+    font-family: 'Playfair Display', serif;
+    font-size: 13px;
+    font-weight: 700;
+    color: rgba(216, 198, 162, 0.7);
+    letter-spacing: 1px;
+}
+
+.tlee-member-avatar-wrap {
+    position: relative;
+    width: 124px;
+    height: 124px;
+    margin: 6px auto 18px;
+    border-radius: 50%;
+    padding: 5px;
+}
+
+.tlee-member-ring {
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    border: 2px dashed rgba(216, 198, 162, 0.55);
+    transition: transform 0.8s ease, border-color 0.4s ease;
+}
+
+.tlee-member-card:hover .tlee-member-ring {
+    transform: rotate(90deg);
+    border-color: #D8C6A2;
+}
+
+.tlee-member-avatar-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 2px solid rgba(255, 255, 255, 0.25);
+    transition: transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.tlee-member-card:hover .tlee-member-avatar-wrap img {
+    transform: scale(1.06);
+}
+
+.tlee-member-info h4 {
+    margin: 0 0 10px;
+    font-family: 'Playfair Display', serif;
+    font-size: 16px;
+    font-weight: 600;
+    color: #ffffff;
+    line-height: 1.35;
+}
+
+.tlee-member-id {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 12px;
+    border-radius: 999px;
+    background: rgba(216, 198, 162, 0.14);
+    border: 1px solid rgba(216, 198, 162, 0.3);
+    color: #e8d8b6;
+    font-size: 12px;
+    letter-spacing: 0.6px;
+}
+
+/* Back to top button */
+.tlee-back-to-top {
+    position: fixed;
+    right: 22px;
+    bottom: 24px;
+    z-index: 9999;
+    width: 44px;
+    height: 44px;
+    border: 1px solid rgba(216, 198, 162, 0.55);
+    border-radius: 50%;
+    background: #173428;
+    color: #D8C6A2;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    box-shadow: 0 10px 24px rgba(0, 0, 0, 0.22);
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(12px);
+    transition: opacity 0.3s ease, transform 0.3s ease, visibility 0.3s ease, background 0.3s ease;
+}
+
+.tlee-back-to-top.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+}
+
+.tlee-back-to-top:hover {
+    background: #D8C6A2;
+    color: #173428;
+    transform: translateY(-3px);
+}
+
+@media (max-width: 1024px) {
+    .tlee-about-hero {
+        grid-template-columns: 1fr;
+        padding: 30px;
+    }
+
+    .tlee-team-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+@media (max-width: 640px) {
+    .tlee-about-section {
+        padding: 55px 0;
+    }
+
+    .tlee-about-title {
+        font-size: 28px;
+    }
+
+    .tlee-about-stats {
+        grid-template-columns: 1fr;
+    }
+
+    .tlee-about-frame img {
+        height: 250px;
+    }
+
+    .tlee-team-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 14px;
+    }
+}
+
+@media (max-width: 420px) {
+    .tlee-team-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .tlee-reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
+    .tlee-about-float-tag {
+        animation: none;
+    }
+}

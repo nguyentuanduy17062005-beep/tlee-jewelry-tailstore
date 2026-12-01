@@ -1062,3 +1062,61 @@ document.addEventListener('DOMContentLoaded', function () {
         }
     }
 });
+/* =========================================================
+   TLEE JEWELRY - SCROLL REVEAL, HEADER GLASS & BACK TO TOP
+   ========================================================= */
+document.addEventListener('DOMContentLoaded', function () {
+    // Auto-attach scroll reveal to key sections & cards if not already tagged
+    const autoTargets = document.querySelectorAll(
+        'section:not(#tlee-about-section), .tlee-product-card, .tlee-category-card, .tlee-review-card'
+    );
+    autoTargets.forEach((el, idx) => {
+        if (!el.classList.contains('tlee-reveal')) {
+            el.classList.add('tlee-reveal');
+            el.style.setProperty('--stagger', String(idx % 5));
+        }
+    });
+
+    const revealItems = document.querySelectorAll('.tlee-reveal');
+    if ('IntersectionObserver' in window) {
+        const observer = new IntersectionObserver(
+            (entries, obs) => {
+                entries.forEach((entry) => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('is-visible');
+                        obs.unobserve(entry.target);
+                    }
+                });
+            },
+            { threshold: 0.1, rootMargin: '0px 0px -35px 0px' }
+        );
+        revealItems.forEach((item) => observer.observe(item));
+    } else {
+        revealItems.forEach((item) => item.classList.add('is-visible'));
+    }
+
+    // Sticky header glassmorphism on scroll
+    const headerEl = document.querySelector('header');
+    const backToTopBtn = document.createElement('button');
+    backToTopBtn.type = 'button';
+    backToTopBtn.className = 'tlee-back-to-top';
+    backToTopBtn.setAttribute('aria-label', 'Lên đầu trang');
+    backToTopBtn.title = 'Lên đầu trang';
+    backToTopBtn.innerHTML = '<i class="fa-solid fa-arrow-up"></i>';
+    document.body.appendChild(backToTopBtn);
+
+    backToTopBtn.addEventListener('click', () => {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    const onScroll = () => {
+        const y = window.scrollY || window.pageYOffset;
+        if (headerEl) {
+            headerEl.classList.toggle('tlee-header-scrolled', y > 30);
+        }
+        backToTopBtn.classList.toggle('show', y > 380);
+    };
+
+    window.addEventListener('scroll', onScroll, { passive: true });
+    onScroll();
+});
