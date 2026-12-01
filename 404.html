@@ -165,7 +165,7 @@
                 </a>
             </li>
             <li>
-                <a href="404.html" class="tlee-mobile-link">
+                <a href="index.html#tlee-about-section" class="tlee-mobile-link">
                     Giới thiệu
                 </a>
             </li>
@@ -675,30 +675,45 @@ document.addEventListener('DOMContentLoaded', function () {
             </div>
             <div class="tlee-members-grid">
                 <div class="tlee-member-card">
+                    <div class="tlee-member-image">
+                        <img src="assets/images/images/hoai.jpg" alt="Đinh Thị Thu Hoài">
+                    </div>
                     <span class="tlee-member-number">01</span>
                     <div class="tlee-member-line"></div>
                     <h3>Đinh Thị Thu Hoài</h3>
                     <p>2024060948</p>
                 </div>
                 <div class="tlee-member-card">
+                    <div class="tlee-member-image">
+                        <img src="assets/images/images/huong.jpg" alt="Trần Nguyễn Thu Hương">
+                    </div>
                     <span class="tlee-member-number">02</span>
                     <div class="tlee-member-line"></div>
                     <h3>Trần Nguyễn Thu Hương</h3>
                     <p>2024060330</p>
                 </div>
                 <div class="tlee-member-card">
+                    <div class="tlee-member-image">
+                        <img src="assets/images/images/ngan.jpg" alt="Trương Hiếu Ngân">
+                    </div>
                     <span class="tlee-member-number">03</span>
                     <div class="tlee-member-line"></div>
                     <h3>Trương Hiếu Ngân</h3>
                     <p>2024060390</p>
                 </div>
                 <div class="tlee-member-card">
+                    <div class="tlee-member-image">
+                        <img src="assets/images/images/qa.jpg" alt="Trần Thị Quỳnh Anh">
+                    </div>
                     <span class="tlee-member-number">04</span>
                     <div class="tlee-member-line"></div>
                     <h3>Trần Thị Quỳnh Anh</h3>
                     <p>2024060937</p>
                 </div>
                 <div class="tlee-member-card">
+                    <div class="tlee-member-image">
+                        <img src="assets/images/images/anh.jpg" alt="Lê Thị Ngọc Ánh">
+                    </div>
                     <span class="tlee-member-number">05</span>
                     <div class="tlee-member-line"></div>
                     <h3>Lê Thị Ngọc Ánh</h3>
@@ -845,6 +860,25 @@ document.addEventListener('DOMContentLoaded', function () {
     transform: translateY(-5px);
     border-color: #52745F;
     box-shadow: 0 12px 30px rgba(36, 75, 59, 0.08);
+}
+#tlee-group-intro .tlee-member-image {
+    width: 100%;
+    aspect-ratio: 3 / 4;
+    margin-bottom: 22px;
+    overflow: hidden;
+    background: #F5F1E8;
+    border-radius: 5px;
+}
+#tlee-group-intro .tlee-member-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    transition: transform 0.4s ease;
+}
+#tlee-group-intro .tlee-member-card:hover .tlee-member-image img {
+    transform: scale(1.04);
 }
 #tlee-group-intro .tlee-member-number {
     color: #C49A45;
